@@ -127,6 +127,19 @@ $("#servicesGrid").innerHTML = SERVICES.map(
   (s) => `<div class="card service"><div class="icon">${ICONS[s.icon] ?? esc(s.icon)}</div><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p></div>`
 ).join("");
 
+/* ---------- 협업사 ---------- */
+$("#partnersGrid").innerHTML = PARTNERS.map((p) => {
+  const host = p.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  return `
+  <a class="card partner" href="${esc(p.url)}" target="_blank" rel="noopener">
+    <div class="partner-body">
+      <p class="partner-cat">${esc(p.category)}</p>
+      <h3>${esc(p.name)}${p.nameEn ? ` <small>${esc(p.nameEn)}</small>` : ""}</h3>
+      <p class="partner-link">${esc(host)} <span aria-hidden="true">↗</span></p>
+    </div>
+  </a>`;
+}).join("");
+
 /* ---------- 소식 ---------- */
 $("#newsList").innerHTML = NEWS.map(
   (n) => `<li><time>${esc(n.date)}</time><span class="cat">${esc(n.category)}</span><span class="title">${esc(n.title)}</span></li>`

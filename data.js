@@ -186,6 +186,28 @@ const SERVICES = [
   },
 ];
 
+// 협업사
+const PARTNERS = [
+  {
+    name: "멜리고",
+    nameEn: "",
+    category: "올인원 3D 방송 툴",
+    url: "https://kr.ftsame.com/",
+  },
+  {
+    name: "팬시티",
+    nameEn: "",
+    category: "버추얼 팬덤 플랫폼",
+    url: "https://www.fancity.io/",
+  },
+  {
+    name: "BB88 Studio",
+    nameEn: "",
+    category: "녹음, 믹싱, 에디팅을 한번에",
+    url: "https://www.bb88studio.com/",
+  },
+];
+
 // 공지 / 뉴스 — 최신 소식을 맨 위에 추가하세요
 const NEWS = [
   { date: "2026.09", category: "데뷔", title: "푸르다, 코멧, 세랑, 멜린, 우주최강먼지 CHZZK 데뷔" },

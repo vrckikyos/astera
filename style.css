@@ -144,6 +144,17 @@ h3 { font-size: 1.15rem; }
 .service p { color: var(--muted); font-size: 0.93rem; }
 .service:hover { border-color: var(--p1); }
 
+/* 협업사 */
+.partners-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.partner { display: block; transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s; }
+.partner:hover { transform: translateY(-4px); border-color: var(--sky); box-shadow: 0 14px 36px -14px rgba(151, 202, 245, 0.55); }
+.partner-body { min-width: 0; }
+.partner-cat { font-size: 0.8rem; font-weight: 700; color: var(--sky); margin-bottom: 2px; }
+.partner h3 { font-size: 1.2rem; }
+.partner h3 small { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-left: 4px; }
+.partner-link { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+.partner:hover .partner-link { color: var(--lav); }
+
 /* 소식 */
 .news-list { list-style: none; border-top: 1px solid var(--line);
   overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--peri) transparent; }
