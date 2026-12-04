@@ -117,7 +117,9 @@ h3 { font-size: 1.15rem; }
 }
 .creator:hover { transform: translateY(-6px); border-color: var(--accent);
   box-shadow: 0 16px 40px -12px var(--accent); }
-.creator-photo { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--bg-2); }
+.creator-photo { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--bg-2);
+  /* 배경이 투명한 캐릭터 사진 뒤에 크리에이터 색 빛 (기본 이미지와 같은 느낌) */
+  background: radial-gradient(75% 75% at 50% 35%, color-mix(in srgb, var(--accent, #97caf5) 80%, transparent), #120d2b); }
 .creator-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
 .creator:hover .creator-photo img { transform: scale(1.05); }
 .creator-photo::after { content: ""; position: absolute; inset: auto 0 0 0; height: 40%;

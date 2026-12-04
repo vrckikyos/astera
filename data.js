@@ -83,7 +83,7 @@ const STREAMERS = [
   {
     name: "푸르다",
     nameEn: "Purda",
-    photo: "",
+    photo: "images/streamers/purda.png",
     color: "#7fd3e8",
     intro: "",
     tags: [],
@@ -135,7 +135,7 @@ const STREAMERS = [
   {
     name: "우주최강먼지",
     nameEn: "Dust",
-    photo: "",
+    photo: "images/streamers/dust.png",
     color: "#9aa7ff",
     intro: "",
     tags: [],
