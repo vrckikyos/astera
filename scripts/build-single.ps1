@@ -11,7 +11,8 @@
 #  - 크리에이터 이름 → 스트리머 A, B, C … / 방송국·SNS·오디션 등 모든 링크 → 눌러도 이동하지 않음
 #  - 하단 대표 이름·사업자등록번호·주소 삭제
 #  - 새 소식, 협업사, 메일 주소, 유튜브 영상 → 가짜 내용으로 바꾸고 흐리게 가림 (클릭 불가)
-#  - 로고, 크리에이터 사진, 나머지 소개 문구는 그대로
+#  - 크리에이터 사진 → 기본 이미지(별 + A, B …)
+#  - 로고와 나머지 소개 문구는 그대로
 
 param([switch]$Sample)
 
@@ -67,7 +68,11 @@ if ($Sample) {
       param($m) $l = [char](65 + $script:k); $script:k++; $m.Groups[1].Value + '"' + $prefix + $l + '"'
     })
   }
-  $dataJs = Edit-Block $dataJs "const STREAMERS = [" { param($b) $b = Set-Letters $b "name" "스트리머 "; Set-Letters $b "nameEn" "Streamer " }
+  $dataJs = Edit-Block $dataJs "const STREAMERS = [" { param($b)
+    $b = Set-Letters $b "name" "스트리머 "
+    $b = Set-Letters $b "nameEn" "Streamer "
+    [regex]::Replace($b, '(?m)^(\s*photo\s*:\s*)"[^"]*"', '$1""')   # 사진 → 기본 이미지
+  }
   $dataJs = Edit-Block $dataJs "const PARTNERS = [" { param($b)
     $b = Set-Letters $b "name" "협업사 "
     $b = [regex]::Replace($b, '(?m)^(\s*category\s*:\s*)"[^"]*"', '$1"협업 분야"')
