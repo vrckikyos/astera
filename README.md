@@ -36,10 +36,12 @@
 | `followers-config.json` | 누적 팔로워 집계 대상 (크리에이터별 SOOP·CHZZK·YouTube 채널 ID) |
 | `followers.json` | 집계 결과. **자동으로 만들어지는 파일이라 직접 고치지 않습니다** |
 | `scripts/update-followers.ps1` | 팔로워 수를 모으는 스크립트 |
+| `videos.json` | "Astera의 활동" 영상 목록. **자동으로 만들어지는 파일이라 직접 고치지 않습니다** |
+| `scripts/update-videos.ps1` | 유튜브 영상 목록을 모으는 스크립트 |
 | `scripts/serve.ps1` | 로컬 미리보기 서버 |
 | `scripts/setup.ps1` | 새 PC 준비 (도구 설치, GitHub 로그인, 사이트 내려받기) |
 | `CLAUDE.md` | Claude가 자동으로 읽는 작업 규칙 |
-| `.github/workflows/update-followers.yml` | 매일 자정 팔로워 집계를 실행하는 자동 작업 설정 |
+| `.github/workflows/update-followers.yml` | 매일 자정 팔로워 집계와 영상 목록 갱신을 실행하는 자동 작업 설정 |
 
 저장소에 올리지 않는 파일(`.gitignore`): `.claude/`(미리보기 설정), 원본 로고 파일(`astera_logo-01.png`, `HGE_Creator_Logo-…png`).
 
@@ -93,6 +95,19 @@
 - **YouTube API 키**: Google Cloud에서 발급한 키입니다. 사용은 YouTube Data API v3로 제한되어 있고, 저장소 Settings → Secrets and variables → Actions에 `YOUTUBE_API_KEY`로 저장되어 있습니다. 키 값은 코드에 넣지 않습니다.
 - 공개 저장소에 60일 동안 활동이 없으면 GitHub이 예약 작업을 멈춥니다. 매일 봇이 커밋하므로 보통은 문제가 없지만, 멈추면 Actions 탭에서 다시 켜면 됩니다.
 
+### 유튜브 영상 ("Astera의 활동" 섹션)
+
+맨 아래 **Astera의 활동** 섹션의 영상도 같은 자동 작업에서 매일 함께 갱신됩니다.
+
+1. `scripts/update-videos.ps1`이 YouTube API로 각 채널의 공개 영상을 모읍니다. 퍼가기(임베드)가 막힌 영상과 예정 라이브는 뺍니다.
+2. 3분 이하 영상 중 `youtube.com/shorts/…` 주소로 열리는 것은 **숏폼**, 나머지는 **롱폼**으로 나눕니다.
+3. 롱폼·숏폼 각각 최신순 최대 150개를 `videos.json`에 저장합니다. 직접 고치지 않습니다.
+4. 사이트는 위 줄에 롱폼, 아래 줄에 숏폼을 오른쪽→왼쪽으로 흘려 보여주고, 누르면 페이지 안에서 바로 재생합니다.
+
+- **대상 채널**: 크리에이터 채널은 `followers-config.json`의 `creators`, Astera 공식 채널 등 추가 채널은 `videoChannels`에 있습니다.
+- 개수를 바꾸려면 `scripts/update-videos.ps1` 위쪽의 `$maxPerChannel`(채널당), `$maxEach`(롱폼·숏폼 각각)를 고칩니다.
+- 영상 섹션 제목·문구는 `index.html`의 `id="videos"` 부분에 있습니다.
+
 ---
 
 ## 5. 배포 (GitHub Pages)
@@ -138,7 +153,7 @@ irm https://raw.githubusercontent.com/vrckikyos/astera/main/scripts/setup.ps1 | 
 |---|---|
 | 호스팅 (GitHub Pages), HTTPS | 무료 |
 | 팔로워 자동 집계 (GitHub Actions, 공개 저장소) | 무료 |
-| YouTube Data API (하루 1회 조회, 무료 한도의 0.01%) | 무료 |
+| YouTube Data API (하루 1회 조회, 무료 한도의 1% 미만) | 무료 |
 | 오디션 지원서 (구글폼), 문의 (이메일 링크) | 무료 |
 | 폰트 (Pretendard, 상업적 이용 가능) | 무료 |
 | 나만의 도메인 (예: astera.kr) | 선택 사항, 연 1~3만원. 구입 후 저장소 Settings → Pages → Custom domain에서 연결 |
