@@ -30,17 +30,37 @@ function Get-ChzzkFollowers([string]$id) {
   return [int64]$j.content.followerCount
 }
 
-function Get-YoutubeSubs([string]$id) {
-  $html = Get-Text "https://www.youtube.com/channel/$id"
-  # 채널 본인의 헤더(마지막 pageHeaderViewModel) 안의 구독자 수만 읽음
-  $i = $html.LastIndexOf('pageHeaderViewModel')
-  if ($i -lt 0) { throw "헤더를 찾지 못함" }
-  $seg = $html.Substring($i, [Math]::Min(20000, $html.Length - $i))
-  $m = [regex]::Match($seg, '"content":"([\d.,]+)\s*([KMB]?)\s+subscribers?"')
-  if (-not $m.Success) { throw "구독자 수 없음 (비공개일 수 있음)" }
+function Find-YoutubeSubs([string]$html) {
+  # 1) 채널 본인 헤더의 metadataParts (추천 채널 목록은 subscriberCountText 를 쓰므로 섞이지 않음)
+  $m = [regex]::Match($html, '"metadataParts":\[\{"text":\{"content":"([\d.,]+)\s*([KMB]?)\s+subscribers?"')
+  if (-not $m.Success) {
+    # 2) 각 pageHeaderViewModel 뒤쪽에서 찾기
+    foreach ($hm in [regex]::Matches($html, 'pageHeaderViewModel')) {
+      $seg = $html.Substring($hm.Index, [Math]::Min(40000, $html.Length - $hm.Index))
+      $m = [regex]::Match($seg, '"content":"([\d.,]+)\s*([KMB]?)\s+subscribers?"')
+      if ($m.Success) { break }
+    }
+  }
+  if (-not $m -or -not $m.Success) { return $null }
   $n = [double]::Parse($m.Groups[1].Value.Replace(",", ""), [Globalization.CultureInfo]::InvariantCulture)
   switch ($m.Groups[2].Value) { "K" { $n *= 1e3 } "M" { $n *= 1e6 } "B" { $n *= 1e9 } }
   return [int64][Math]::Round($n)
+}
+
+function Get-YoutubeSubs([string]$id) {
+  # 같은 채널도 요청마다 페이지 구성이 조금씩 달라서, 주소를 바꿔가며 최대 4번 시도
+  $urls = @(
+    "https://www.youtube.com/channel/$id?hl=en&gl=US",
+    "https://www.youtube.com/channel/$id/videos?hl=en&gl=US",
+    "https://www.youtube.com/channel/$id/featured?hl=en&gl=US",
+    "https://www.youtube.com/channel/$id/about?hl=en&gl=US"
+  )
+  foreach ($u in $urls) {
+    try { $n = Find-YoutubeSubs (Get-Text $u) } catch { $n = $null }
+    if ($null -ne $n) { return $n }
+    Start-Sleep -Seconds 2
+  }
+  throw "구독자 수를 찾지 못함 (비공개이거나 페이지 구조 변경)"
 }
 
 $config = Get-Content $configPath -Raw -Encoding UTF8 | ConvertFrom-Json
