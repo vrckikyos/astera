@@ -35,8 +35,25 @@ $("#footerSocial").innerHTML = Object.entries(SITE.socials)
 
 /* ---------- 통계 ---------- */
 $("#stats").innerHTML = STATS.map(
-  (s) => `<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`
+  (s) => `<div class="stat"${s.key ? ` data-key="${esc(s.key)}"` : ""}><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`
 ).join("");
+
+/* 누적 팔로워: followers.json (GitHub Actions 가 매일 갱신) 에서 합계를 불러와 표시 */
+fetch("followers.json", { cache: "no-cache" })
+  .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+  .then((d) => {
+    const box = document.querySelector('.stat[data-key="followers"]');
+    if (!box || !Number.isFinite(d.total) || d.total <= 0) return;
+    box.querySelector("strong").textContent = d.total.toLocaleString("ko-KR");
+    const t = new Date(d.updatedAt);
+    if (!isNaN(t)) {
+      const note = document.createElement("small");
+      note.className = "stat-note";
+      note.textContent = `${t.getFullYear()}.${String(t.getMonth() + 1).padStart(2, "0")}.${String(t.getDate()).padStart(2, "0")} 기준 · SOOP·치지직·유튜브 합산`;
+      box.appendChild(note);
+    }
+  })
+  .catch(() => {}); // 실패하면 data.js 의 기본값 유지
 
 /* ---------- 크리에이터 ---------- */
 function placeholderAvatar(name, color) {
@@ -65,13 +82,13 @@ function creatorCard(c) {
   <article class="creator" style="--accent:${esc(c.color)}" data-platforms="${c.platforms.map((p) => p.type).join(" ")}">
     <div class="creator-photo">
       <img src="${esc(img)}" alt="${esc(c.name)} 프로필 이미지" loading="lazy" />
-      <span class="gen">${esc(c.generation)}</span>
+      ${c.generation ? `<span class="gen">${esc(c.generation)}</span>` : ""}
     </div>
     <div class="creator-body">
-      <h3>${esc(c.name)} <small>${esc(c.nameEn)}</small></h3>
-      <p class="intro">${esc(c.intro)}</p>
-      <div class="tags">${c.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>
-      <p class="schedule">🗓 ${esc(c.schedule)}</p>
+      <h3>${esc(c.name)}${c.nameEn ? ` <small>${esc(c.nameEn)}</small>` : ""}</h3>
+      ${c.intro ? `<p class="intro">${esc(c.intro)}</p>` : ""}
+      ${c.tags?.length ? `<div class="tags">${c.tags.map((t) => `<span>#${esc(t)}</span>`).join("")}</div>` : ""}
+      ${c.schedule ? `<p class="schedule">🗓 ${esc(c.schedule)}</p>` : ""}
       <div class="badges">${badges}</div>
     </div>
   </article>`;

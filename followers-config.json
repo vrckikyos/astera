@@ -1,0 +1,13 @@
+{
+  "_설명": "누적 팔로워 자동 집계 대상. soop=SOOP 아이디, chzzk=치지직 채널 ID, youtube=유튜브 채널 ID(UC로 시작). 없는 플랫폼은 빈 칸으로 두세요.",
+  "creators": [
+    { "name": "조아라",       "soop": "joaras2",    "chzzk": "",                                 "youtube": "UCLfcG3FKGr4qhze-PnxY7ag" },
+    { "name": "노아란",       "soop": "aranroh",    "chzzk": "",                                 "youtube": "UCvcNDkcaArTlu4pHr0O_lpA" },
+    { "name": "이귤락",       "soop": "gyoollock2", "chzzk": "",                                 "youtube": "UC8aUZ0T9qqx2f6AMfqIqbdg" },
+    { "name": "푸르다",       "soop": "",           "chzzk": "2aad85c87347d0fe28445865615e26f8", "youtube": "UCxF6d5GVrQGbQdF6MYtdbKw" },
+    { "name": "코멧",         "soop": "",           "chzzk": "b2d5af771e2ace887c86e514e953b4f2", "youtube": "UCdaOGLgA6TuBFsyKdHA1NQw" },
+    { "name": "세랑",         "soop": "",           "chzzk": "71a3d031b8583db2e70398222c5a2393", "youtube": "UCyEfasV3-rbnmI0aGnxZ9HA" },
+    { "name": "멜린",         "soop": "",           "chzzk": "390687bafe777dcbfe204a4373e41125", "youtube": "UCZxMLvXQhfio_jwc5ls-4HA" },
+    { "name": "우주최강먼지", "soop": "",           "chzzk": "9b7304df7b3b6e16b2637a284f30671a", "youtube": "UCbloHh9rZubhCpVYsRf7oZg" }
+  ]
+}

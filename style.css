@@ -96,6 +96,7 @@ h3 { font-size: 1.15rem; }
 .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .stat strong { display: block; font-size: 2.2rem; font-weight: 800; }
 .stat span { color: var(--muted); font-size: 0.95rem; }
+.stat .stat-note { display: block; margin-top: 6px; font-size: 0.72rem; color: var(--muted); opacity: 0.75; }
 
 /* 그리드 / 카드 */
 .grid { display: grid; gap: 22px; }
