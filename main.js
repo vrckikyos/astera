@@ -128,10 +128,16 @@ $("#servicesGrid").innerHTML = SERVICES.map(
 ).join("");
 
 /* ---------- 협업사 ---------- */
+// 로고가 없을 때 표시할 글자: 영문은 앞 2글자(BB), 한글은 첫 글자(멜)
+const initials = (s) => (/^[A-Za-z0-9]/.test(s) ? s.replace(/\s.*/, "").slice(0, 2).toUpperCase() : s.charAt(0));
 $("#partnersGrid").innerHTML = PARTNERS.map((p) => {
   const host = p.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  const mark = p.logo
+    ? `<div class="partner-mark has-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고" loading="lazy" /></div>`
+    : `<div class="partner-mark"><span>${esc(initials(p.nameEn || p.name))}</span></div>`;
   return `
   <a class="card partner" href="${esc(p.url)}" target="_blank" rel="noopener">
+    ${mark}
     <div class="partner-body">
       <p class="partner-cat">${esc(p.category)}</p>
       <h3>${esc(p.name)}${p.nameEn ? ` <small>${esc(p.nameEn)}</small>` : ""}</h3>

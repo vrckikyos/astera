@@ -186,25 +186,32 @@ const SERVICES = [
   },
 ];
 
-// 협업사
+// 협업사 — logo 에 이미지 경로를 넣으면 로고가, 비워두면 이름 첫 글자가 표시됩니다 (로고 파일은 images/partners/ 에)
 const PARTNERS = [
   {
     name: "멜리고",
     nameEn: "",
     category: "올인원 3D 방송 툴",
-    url: "https://kr.ftsame.com/",
+    url: "https://kr.ftsame.com/",
   },
   {
     name: "팬시티",
     nameEn: "",
     category: "버추얼 팬덤 플랫폼",
-    url: "https://www.fancity.io/",
+    url: "https://www.fancity.io/",
   },
   {
     name: "BB88 Studio",
     nameEn: "",
     category: "녹음, 믹싱, 에디팅을 한번에",
-    url: "https://www.bb88studio.com/",
+    url: "https://www.bb88studio.com/",
+  },
+  {
+    name: "HGE Games",
+    nameEn: "",
+    category: "공포게임 인디 게임 개발사",
+    url: "https://hgegames.com/",
+    logo: "images/partners/hge-games.png",
   },
 ];
 
