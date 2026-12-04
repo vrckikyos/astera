@@ -145,7 +145,9 @@ h3 { font-size: 1.15rem; }
 .service:hover { border-color: var(--p1); }
 
 /* 협업사 */
-.partners-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+/* PC: 한 줄에 4개 / 태블릿·휴대폰: 한 줄에 2개 */
+.partners-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 1100px) { .partners-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .partner { display: flex; align-items: center; gap: 20px; transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s; }
 .partner:hover { transform: translateY(-4px); border-color: var(--sky); box-shadow: 0 14px 36px -14px rgba(151, 202, 245, 0.55); }
 .partner-mark { flex: none; width: 72px; height: 72px; border-radius: 18px; display: grid; place-items: center; overflow: hidden;
@@ -158,7 +160,18 @@ h3 { font-size: 1.15rem; }
 .partner-cat { font-size: 0.8rem; font-weight: 700; color: var(--sky); margin-bottom: 2px; }
 .partner h3 { font-size: 1.2rem; }
 .partner h3 small { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-left: 4px; }
-.partner-link { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+.partner-link { margin-top: 6px; font-size: 0.85rem; color: var(--muted); overflow-wrap: anywhere; }
+/* 4칸일 때는 카드가 좁아서 로고를 위, 글자를 아래로 배치 */
+.partner { padding: 22px; }
+@media (min-width: 1101px), (max-width: 600px) {
+  .partner { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .partner-mark { width: 60px; height: 60px; border-radius: 15px; }
+}
+@media (max-width: 600px) {
+  .partner { padding: 16px; }
+  .partner h3 { font-size: 1.05rem; }
+  .partner-link { font-size: 0.78rem; }
+}
 .partner:hover .partner-link { color: var(--lav); }
 
 /* 소식 */
