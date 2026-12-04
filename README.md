@@ -37,6 +37,8 @@
 | `followers.json` | 집계 결과. **자동으로 만들어지는 파일이라 직접 고치지 않습니다** |
 | `scripts/update-followers.ps1` | 팔로워 수를 모으는 스크립트 |
 | `scripts/serve.ps1` | 로컬 미리보기 서버 |
+| `scripts/setup.ps1` | 새 PC 준비 (도구 설치, GitHub 로그인, 사이트 내려받기) |
+| `CLAUDE.md` | Claude가 자동으로 읽는 작업 규칙 |
 | `.github/workflows/update-followers.yml` | 매일 자정 팔로워 집계를 실행하는 자동 작업 설정 |
 
 저장소에 올리지 않는 파일(`.gitignore`): `.claude/`(미리보기 설정), 원본 로고 파일(`astera_logo-01.png`, `HGE_Creator_Logo-…png`).
@@ -109,22 +111,22 @@
 - **브라우저 캐시**: 사이트를 이미 열어 봤던 사람에게는 최대 10분 정도 이전 내용이 보일 수 있습니다(GitHub Pages 기본 동작). 새로고침하면 바로 보입니다.
 
 ### 다른 PC나 다른 계정에서 이어서 작업하기
-1. Git과 GitHub CLI를 설치합니다.
-   ```powershell
-   winget install --id Git.Git -e
-   ```
-   ```powershell
-   winget install --id GitHub.cli -e
-   ```
-2. GitHub에 로그인합니다. 저장소에 올리려면 `vrckikyos` 계정이거나, 이 계정이 협업자(Collaborator)로 초대한 계정이어야 합니다.
-   ```powershell
-   gh auth login --hostname github.com --git-protocol https --web
-   ```
-3. 저장소를 내려받습니다.
-   ```powershell
-   gh repo clone vrckikyos/astera
-   ```
-4. 내려받은 폴더에서 수정하고, 위 "수정 후 올리는 순서"대로 올립니다.
+
+**같은 PC에서 다른 Claude 계정으로 쓰는 경우**: 따로 할 일이 없습니다. Git, GitHub CLI, GitHub 로그인이 모두 이 PC에 그대로 있습니다. Claude에서 이 폴더를 열고 수정할 내용을 말하면 됩니다.
+
+**다른 PC에서 쓰는 경우**: PowerShell에 아래 한 줄을 붙여넣고 실행하면 한 번에 준비됩니다.
+```powershell
+irm https://raw.githubusercontent.com/vrckikyos/astera/main/scripts/setup.ps1 | iex
+```
+이 명령(`scripts/setup.ps1`)은 아래 일을 순서대로 하고, 이미 되어 있는 단계는 건너뜁니다.
+1. Git과 GitHub CLI가 없으면 설치합니다.
+2. GitHub에 로그인되어 있지 않으면 브라우저에서 로그인·승인을 받습니다. 이 단계만 직접 하면 됩니다.
+3. 바탕화면의 `Astera homepage` 폴더로 사이트를 내려받습니다. 이미 있으면 최신으로 업데이트합니다.
+4. 커밋에 쓸 이름·이메일(GitHub 비공개 주소)과 미리보기 설정을 만듭니다.
+
+그 다음 Claude에서 그 폴더를 열면, Claude가 `CLAUDE.md`와 이 README를 읽고 이어서 작업합니다.
+
+저장소에 올리려면 `vrckikyos` 계정으로 로그인하거나, `vrckikyos`가 저장소 Settings → Collaborators에서 초대한 계정이어야 합니다. 권한이 없으면 스크립트 마지막에 경고가 나옵니다.
 
 팔로워 자동 집계와 YouTube API 키는 GitHub에 저장되어 있어서, PC나 계정이 바뀌어도 그대로 동작합니다.
 
