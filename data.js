@@ -209,7 +209,7 @@ const PARTNERS = [
   {
     name: "HGE Games",
     nameEn: "",
-    category: "공포게임 인디 게임 개발사",
+    category: "인디 게임 개발, 크리에이터 게임 파트너",
     url: "https://hgecreator.com/",
     logo: "images/partners/hge-games.png",
   },
