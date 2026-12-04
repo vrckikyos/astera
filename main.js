@@ -1,7 +1,7 @@
 /* Astera 홈페이지 렌더링 스크립트 — 내용 수정은 data.js 에서 하세요 */
 
 const PLATFORMS = {
-  chzzk:     { label: "치지직",    color: "#00ffa3", text: "#04140d" },
+  chzzk:     { label: "CHZZK",     color: "#00ffa3", text: "#04140d" },
   soop:      { label: "SOOP",      color: "#2f6bff", text: "#fff" },
   youtube:   { label: "YouTube",   color: "#ff0033", text: "#fff" },
   twitch:    { label: "Twitch",    color: "#9146ff", text: "#fff" },
@@ -49,7 +49,7 @@ fetch("followers.json", { cache: "no-cache" })
     if (!isNaN(t)) {
       const note = document.createElement("small");
       note.className = "stat-note";
-      note.textContent = `${t.getFullYear()}.${String(t.getMonth() + 1).padStart(2, "0")}.${String(t.getDate()).padStart(2, "0")} 기준 · SOOP·치지직·유튜브 합산`;
+      note.textContent = `${t.getFullYear()}.${String(t.getMonth() + 1).padStart(2, "0")}.${String(t.getDate()).padStart(2, "0")} 기준 · SOOP·CHZZK·YouTube 합산`;
       box.appendChild(note);
     }
   })
