@@ -47,7 +47,25 @@ function Find-YoutubeSubs([string]$html) {
   return [int64][Math]::Round($n)
 }
 
+# YouTube API 키(GitHub Secrets 의 YOUTUBE_API_KEY)가 있으면 공식 API로 한 번에 정확히 조회
+$script:ytApi = $null
+function Get-YoutubeApiCounts([string[]]$ids) {
+  $key = $env:YOUTUBE_API_KEY
+  if ([string]::IsNullOrWhiteSpace($key) -or $ids.Count -eq 0) { return $null }
+  try {
+    $j = Get-Text ("https://www.googleapis.com/youtube/v3/channels?part=statistics&maxResults=50&id=" + ($ids -join ",") + "&key=" + $key) | ConvertFrom-Json
+    $map = @{}
+    foreach ($it in $j.items) { if (-not $it.statistics.hiddenSubscriberCount) { $map[$it.id] = [int64]$it.statistics.subscriberCount } }
+    Write-Host ("YouTube API 사용: {0}개 채널 조회" -f $map.Count)
+    return $map
+  } catch {
+    Write-Host ("YouTube API 실패, 페이지 읽기로 대체: {0}" -f $_.Exception.Message)
+    return $null
+  }
+}
+
 function Get-YoutubeSubs([string]$id) {
+  if ($script:ytApi -and $script:ytApi.ContainsKey($id)) { return $script:ytApi[$id] }
   # 같은 채널도 요청마다 페이지 구성이 조금씩 달라서, 주소를 바꿔가며 최대 4번 시도
   $urls = @(
     "https://www.youtube.com/channel/$id?hl=en&gl=US",
@@ -68,6 +86,8 @@ $prev = @{}
 if (Test-Path $outPath) {
   (Get-Content $outPath -Raw -Encoding UTF8 | ConvertFrom-Json).creators | ForEach-Object { $prev[$_.name] = $_ }
 }
+
+$script:ytApi = Get-YoutubeApiCounts @($config.creators | ForEach-Object { $_.youtube } | Where-Object { $_ })
 
 $fetchers = [ordered]@{ soop = ${function:Get-SoopFans}; chzzk = ${function:Get-ChzzkFollowers}; youtube = ${function:Get-YoutubeSubs} }
 $results = @()
