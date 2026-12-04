@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astera | 버추얼 MCN</title>
+  <meta name="description" content="버추얼 스트리머 MCN Astera(아스테라) 공식 홈페이지 - 소속 크리에이터, 지원 프로그램, 오디션 안내" />
+  <meta property="og:title" content="Astera | 버추얼 MCN" />
+  <meta property="og:description" content="별처럼 빛나는 버추얼 크리에이터의 무대" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo.png" />
+  <meta name="theme-color" content="#06061a" />
+  <link rel="icon" type="image/png" href="images/logo-mark.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <!-- ===== 헤더 ===== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" aria-label="Astera 홈으로">
+      <img src="images/logo-mark.png" alt="" class="logo-mark" width="36" height="36" />
+      <img src="images/logo-wordmark.png" alt="ASTERA" class="logo-text" width="487" height="72" />
+    </a>
+    <button class="nav-toggle" aria-label="메뉴 열기" id="navToggle">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">소개</a>
+      <a href="#creators">크리에이터</a>
+      <a href="#services">지원 프로그램</a>
+      <a href="#news">소식</a>
+      <a href="#audition">오디션</a>
+      <a href="#contact" class="btn btn-sm">문의하기</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== 히어로 ===== -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <h1 class="hero-title">
+          <img src="images/logo.png" alt="ASTERA - Virtual Entertainment" class="hero-logo" width="1000" height="1300" />
+        </h1>
+        <p class="hero-tagline" data-site="tagline"></p>
+        <div class="hero-cta">
+          <a href="#creators" class="btn">크리에이터 보기</a>
+          <a href="#audition" class="btn btn-ghost">오디션 지원</a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="아래로">↓</a>
+    </section>
+
+    <!-- ===== 소개 ===== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div>
+          <p class="eyebrow">ABOUT US</p>
+          <h2>크리에이터는 방송에만,<br />나머지는 <span class="grad">Astera</span>가.</h2>
+          <p class="lead" data-site="description"></p>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ===== 크리에이터 ===== -->
+    <section class="section" id="creators">
+      <div class="container">
+        <p class="eyebrow">CREATORS</p>
+        <h2>소속 크리에이터</h2>
+        <div class="filters" id="filters" role="tablist" aria-label="플랫폼 필터"></div>
+        <div class="grid creators-grid" id="creatorsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== 지원 프로그램 ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">WHAT WE PROVIDE</p>
+        <h2>Astera가 제공하는 것</h2>
+        <p class="lead">방송, 유튜브, 콘텐츠 기획 등 크리에이터가 혼자 생각하고 감당해야 하는 일을 Astera가 함께합니다.</p>
+        <div class="grid services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== 소식 ===== -->
+    <section class="section" id="news">
+      <div class="container">
+        <p class="eyebrow">NEWS</p>
+        <h2>새 소식</h2>
+        <ul class="news-list" id="newsList"></ul>
+      </div>
+    </section>
+
+    <!-- ===== 오디션 ===== -->
+    <section class="section" id="audition">
+      <div class="container audition">
+        <div>
+          <p class="eyebrow">AUDITION</p>
+          <h2>다음 별이 되어주세요</h2>
+          <p class="lead">Astera와 함께 빛날 버추얼 크리에이터를 상시 모집합니다.</p>
+          <ul class="checklist" id="auditionReq"></ul>
+          <a class="btn" id="auditionBtn" target="_blank" rel="noopener">지원서 작성하기 →</a>
+        </div>
+        <ol class="steps" id="auditionSteps"></ol>
+      </div>
+    </section>
+
+    <!-- ===== 문의 ===== -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <p class="eyebrow">CONTACT</p>
+        <h2>문의하기</h2>
+        <div class="grid contact-grid">
+          <div class="card">
+            <h3>일반 문의</h3>
+            <p>크리에이터·팬 문의, 기타 안내</p>
+            <a class="mail" id="mailGeneral"></a>
+          </div>
+          <div class="card">
+            <h3>비즈니스 · 광고 제휴</h3>
+            <p>광고, 브랜드 콜라보, 행사 섭외</p>
+            <a class="mail" id="mailBiz"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="logo" aria-label="Astera 홈으로">
+          <img src="images/logo-mark.png" alt="" class="logo-mark" width="36" height="36" />
+          <img src="images/logo-wordmark.png" alt="ASTERA" class="logo-text" width="487" height="72" />
+        </a>
+        <p class="muted" id="footerInfo"></p>
+        <p class="muted">© <span id="year"></span> <span data-site="name"></span>. All rights reserved.</p>
+      </div>
+      <div class="footer-social" id="footerSocial"></div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
