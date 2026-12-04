@@ -42,7 +42,7 @@ const STATS = [
 const STREAMERS = [
   {
     name: "조아라",
-    nameEn: "",
+    nameEn: "Joara",
     photo: "",
     color: "#97caf5",
     intro: "",
@@ -55,7 +55,7 @@ const STREAMERS = [
   },
   {
     name: "노아란",
-    nameEn: "",
+    nameEn: "Roharan",
     photo: "",
     color: "#a9b5f6",
     intro: "",
@@ -68,7 +68,7 @@ const STREAMERS = [
   },
   {
     name: "이귤락",
-    nameEn: "",
+    nameEn: "Leegyoollcok",
     photo: "",
     color: "#c19bf8",
     intro: "",
@@ -81,7 +81,7 @@ const STREAMERS = [
   },
   {
     name: "푸르다",
-    nameEn: "PURDA",
+    nameEn: "Purda",
     photo: "",
     color: "#7fd3e8",
     intro: "",
@@ -133,7 +133,7 @@ const STREAMERS = [
   },
   {
     name: "우주최강먼지",
-    nameEn: "",
+    nameEn: "Dust",
     photo: "",
     color: "#9aa7ff",
     intro: "",
