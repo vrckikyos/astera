@@ -68,7 +68,7 @@ const STREAMERS = [
   },
   {
     name: "이귤락",
-    nameEn: "Leegyoollcok",
+    nameEn: "Leegyoollock",
     photo: "",
     color: "#c19bf8",
     intro: "",
