@@ -201,6 +201,74 @@ h3 { font-size: 1.15rem; }
   padding: 18px 22px; font-weight: 700; display: flex; align-items: center; gap: 16px; }
 .steps .num { font-size: 0.75rem; color: var(--p1); letter-spacing: 0.1em; }
 
+/* 영상 — 오른쪽에서 왼쪽으로 흐르는 줄 */
+.videos-section .lead { margin-bottom: 28px; }
+.video-rows { display: grid; gap: 12px; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.video-row { overflow: hidden; padding: 4px 0; }
+.video-row-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; color: var(--lav); }
+.video-row + .video-row-label { margin-top: 18px; }
+.video-track { display: flex; width: max-content; animation: video-flow var(--dur, 120s) linear infinite; }
+.video-row.slow .video-track { animation-delay: -15s; }
+.video-row:hover .video-track, .video-row:has(.video-card:focus-visible) .video-track,
+body.modal-open .video-track { animation-play-state: paused; }
+.video-set { display: flex; gap: 16px; padding-right: 16px; }
+@keyframes video-flow { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.video-card { flex: none; width: 260px; display: flex; flex-direction: column; text-align: left; cursor: pointer;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; padding: 0;
+  color: var(--text); font: inherit; transition: border-color 0.2s, transform 0.2s; }
+.video-card:hover, .video-card:focus-visible { border-color: var(--sky); transform: translateY(-3px); outline: none; }
+.video-thumb { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--bg-2); }
+.video-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video-play { position: absolute; left: 50%; top: 50%; width: 52px; height: 36px; transform: translate(-50%, -50%);
+  border-radius: 10px; background: rgba(6, 6, 26, 0.72); transition: background 0.2s; }
+.video-play::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%);
+  border-style: solid; border-width: 8px 0 8px 13px; border-color: transparent transparent transparent #fff; }
+.video-card:hover .video-play { background: #ff0033; }
+.video-meta { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 14px; }
+.video-channel { font-size: 0.75rem; font-weight: 700; color: var(--sky); }
+.video-title { font-size: 0.9rem; font-weight: 600; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; word-break: break-all; }
+.video-date { font-size: 0.72rem; color: var(--muted); }
+/* 숏폼(쇼츠): 세로 카드 */
+.video-card.short { width: 170px; }
+.video-card.short .video-thumb { aspect-ratio: 9 / 16; }
+.video-card.short .video-meta { padding: 10px 12px 12px; }
+.video-card.short .video-title { font-size: 0.85rem; }
+
+/* 영상 재생 창 */
+.video-modal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; }
+.video-modal[hidden] { display: none; }
+.video-modal-backdrop { position: absolute; inset: 0; background: rgba(3, 3, 14, 0.85); backdrop-filter: blur(6px); }
+.video-modal-box { position: relative; width: min(960px, 100%); background: var(--bg-2); border: 1px solid var(--line);
+  border-radius: 16px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
+.video-frame { aspect-ratio: 16 / 9; background: #000; border-radius: 16px 16px 0 0; overflow: hidden; }
+.video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+/* 쇼츠는 세로 화면으로 재생 */
+.video-modal.is-short .video-modal-box { width: min(380px, 100%, calc((100vh - 220px) * 9 / 16)); }
+.video-modal.is-short .video-frame { aspect-ratio: 9 / 16; }
+.video-modal-info { padding: 14px 18px 18px; }
+.video-modal-channel { font-size: 0.8rem; font-weight: 700; color: var(--sky); }
+.video-modal-info h3 { font-size: 1.05rem; margin-top: 2px; }
+.video-modal-close { position: absolute; top: -48px; right: 0; z-index: 1; width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid var(--line); background: rgba(6, 6, 26, 0.8); color: var(--text); font-size: 1rem; cursor: pointer; }
+.video-modal-close:hover { border-color: var(--sky); }
+body.modal-open { overflow: hidden; }
+
+@media (max-width: 600px) {
+  .video-card { width: 210px; }
+  .video-card.short { width: 140px; }
+  .video-modal { padding: 60px 10px 10px; }
+}
+/* 움직임 줄이기 설정을 켠 사용자: 흐르지 않고 손으로 넘겨 보기 */
+@media (prefers-reduced-motion: reduce) {
+  .video-track { animation: none; }
+  .video-row { overflow-x: auto; }
+  .video-set[aria-hidden="true"] { display: none; }
+}
+
 /* 문의 */
 .contact-grid { grid-template-columns: 1fr 1fr; }
 .contact-grid p { color: var(--muted); margin: 6px 0 16px; }

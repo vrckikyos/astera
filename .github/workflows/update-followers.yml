@@ -1,4 +1,4 @@
-# 하루 한 번 소속 크리에이터 팔로워 수를 집계해 followers.json 을 갱신합니다.
+# 하루 한 번 소속 크리에이터 팔로워 수(followers.json)와 유튜브 영상 목록(videos.json)을 갱신합니다.
 # GitHub 저장소의 Actions 탭 → "팔로워 수 갱신" → Run workflow 로 수동 실행도 가능합니다.
 name: 팔로워 수 갱신
 
@@ -29,18 +29,24 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: ./scripts/update-followers.ps1
 
+      - name: 유튜브 영상 목록 갱신
+        shell: pwsh
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: ./scripts/update-videos.ps1
+
       - name: 변경 사항 저장
         id: commit
         run: |
-          if git diff --quiet -- followers.json; then
+          if [ -z "$(git status --porcelain -- followers.json videos.json)" ]; then
             echo "변경 없음"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add followers.json
-          git commit -m "팔로워 수 자동 갱신"
+          git add followers.json videos.json
+          git commit -m "팔로워 수·영상 목록 자동 갱신"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

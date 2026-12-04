@@ -180,6 +180,92 @@ $("#auditionSteps").innerHTML = AUDITION.steps
   .map((s, i) => `<li><span class="num">STEP ${i + 1}</span>${esc(s)}</li>`)
   .join("");
 
+/* ---------- 영상 (videos.json → 오른쪽에서 왼쪽으로 흐르는 줄, 누르면 페이지 안에서 재생) ---------- */
+(function videos() {
+  const section = $("#videos");
+  const rowsBox = $("#videoRows");
+  const modal = $("#videoModal");
+  const frame = $("#videoFrame");
+  let lastFocus = null;
+
+  const fmtDate = (s) => {
+    const d = new Date(s);
+    return isNaN(d) ? "" : `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
+  };
+  const card = (v, clone) => `
+    <button type="button" class="video-card${v.short ? " short" : ""}" data-id="${esc(v.id)}" data-title="${esc(v.title)}" data-channel="${esc(v.channel)}"${v.short ? " data-short" : ""}
+      ${clone ? 'tabindex="-1" aria-hidden="true"' : `aria-label="${esc(v.channel)} - ${esc(v.title)} 재생"`}>
+      <span class="video-thumb">
+        <img src="https://i.ytimg.com/vi/${esc(v.id)}/${v.short ? "hqdefault" : "mqdefault"}.jpg" alt="" loading="lazy" width="320" height="180" />
+        <span class="video-play" aria-hidden="true"></span>
+      </span>
+      <span class="video-meta">
+        <span class="video-channel">${esc(v.channel)}</span>
+        <span class="video-title">${esc(v.title)}</span>
+        <span class="video-date">${fmtDate(v.publishedAt)}</span>
+      </span>
+    </button>`;
+
+  function render(list) {
+    // 위 줄: 롱폼, 아래 줄: 숏폼(쇼츠). 비어 있는 줄은 만들지 않음
+    const rows = [
+      { label: "롱폼", items: list.filter((v) => !v.short), cls: "" },
+      { label: "숏폼", items: list.filter((v) => v.short), cls: " shorts slow" },
+    ].filter((r) => r.items.length);
+    rowsBox.innerHTML = rows
+      .map(({ label, items: r, cls }) => `
+      <p class="video-row-label container">${label}</p>
+      <div class="video-row${cls}">
+        <div class="video-track">
+          <div class="video-set">${r.map((v) => card(v, false)).join("")}</div>
+          <div class="video-set" aria-hidden="true">${r.map((v) => card(v, true)).join("")}</div>
+        </div>
+      </div>`)
+      .join("");
+    section.hidden = false;
+    // 화면 폭과 상관없이 일정한 속도(초당 약 45px)로 흐르도록 길이에 맞춰 시간 계산
+    requestAnimationFrame(() => {
+      rowsBox.querySelectorAll(".video-row").forEach((row) => {
+        const w = row.querySelector(".video-set").scrollWidth;
+        const speed = row.classList.contains("slow") ? 32 : 45;
+        row.style.setProperty("--dur", `${Math.max(20, Math.round(w / speed))}s`);
+      });
+    });
+  }
+
+  function open(btn) {
+    lastFocus = btn;
+    const id = btn.dataset.id;
+    frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1"
+      title="${esc(btn.dataset.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    $("#videoModalTitle").textContent = btn.dataset.title;
+    $("#videoModalChannel").textContent = btn.dataset.channel;
+    modal.classList.toggle("is-short", btn.hasAttribute("data-short"));
+    modal.hidden = false;
+    document.body.classList.add("modal-open");
+    modal.querySelector(".video-modal-close").focus();
+  }
+  function close() {
+    if (modal.hidden) return;
+    frame.innerHTML = ""; // 재생 중지
+    modal.hidden = true;
+    document.body.classList.remove("modal-open");
+    lastFocus?.focus({ preventScroll: true });
+  }
+
+  rowsBox.addEventListener("click", (e) => {
+    const btn = e.target.closest(".video-card");
+    if (btn) open(btn);
+  });
+  modal.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+
+  fetch("videos.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => { if (Array.isArray(d.videos) && d.videos.length) render(d.videos); })
+    .catch(() => {}); // 목록이 없으면 섹션을 숨긴 채로 둠
+})();
+
 /* ---------- 모바일 메뉴 / 헤더 ---------- */
 $("#navToggle").addEventListener("click", () => $("#navLinks").classList.toggle("open"));
 $("#navLinks").addEventListener("click", (e) => {

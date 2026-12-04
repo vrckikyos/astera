@@ -1,5 +1,9 @@
 {
   "_설명": "누적 팔로워 자동 집계 대상. soop=SOOP 아이디, chzzk=치지직 채널 ID, youtube=유튜브 채널 ID(UC로 시작). 없는 플랫폼은 빈 칸으로 두세요.",
+  "_영상": "videoChannels 는 영상 모음(하단 영상 섹션)에만 추가로 들어가는 채널입니다. 크리에이터 유튜브는 자동으로 포함됩니다.",
+  "videoChannels": [
+    { "name": "Astera", "youtube": "UCSq3Sp_CDW2jMGjCXU-7ZuQ" }
+  ],
   "creators": [
     { "name": "조아라",       "soop": "joaras2",    "chzzk": "",                                 "youtube": "UCLfcG3FKGr4qhze-PnxY7ag" },
     { "name": "노아란",       "soop": "aranroh",    "chzzk": "",                                 "youtube": "UCvcNDkcaArTlu4pHr0O_lpA" },

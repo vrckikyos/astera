@@ -32,6 +32,7 @@
       <a href="#partners">협업사</a>
       <a href="#news">소식</a>
       <a href="#audition">오디션</a>
+      <a href="#videos">영상</a>
       <a href="#contact" class="btn btn-sm">문의하기</a>
     </nav>
   </header>
@@ -136,7 +137,29 @@
         </div>
       </div>
     </section>
+    <!-- ===== 영상 (videos.json, 매일 자동 갱신) ===== -->
+    <section class="section videos-section" id="videos" hidden>
+      <div class="container">
+        <p class="eyebrow">ASTERA ON YOUTUBE</p>
+        <h2>Astera의 활동</h2>
+        <p class="lead">Astera의 소속 크리에이터는 다양한 유튜브 활동도 함께합니다.</p>
+      </div>
+      <div class="video-rows" id="videoRows"></div>
+    </section>
   </main>
+
+  <!-- 영상 재생 창 -->
+  <div class="video-modal" id="videoModal" hidden role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-backdrop" data-close></div>
+    <div class="video-modal-box">
+      <button class="video-modal-close" type="button" aria-label="닫기" data-close>✕</button>
+      <div class="video-frame" id="videoFrame"></div>
+      <div class="video-modal-info">
+        <p class="video-modal-channel" id="videoModalChannel"></p>
+        <h3 id="videoModalTitle"></h3>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="container footer-inner">
