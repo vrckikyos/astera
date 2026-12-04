@@ -10,8 +10,8 @@ const PLATFORMS = {
   tiktok:    { label: "TikTok",    color: "#25f4ee", text: "#000" },
   cafe:      { label: "팬카페",    color: "#03c75a", text: "#fff" },
 };
-// 방송 플랫폼(필터에 표시) — SNS는 필터에서 제외
-const STREAM_PLATFORMS = ["chzzk", "soop", "youtube", "twitch"];
+// 방송 플랫폼(필터 버튼에 표시) — 유튜브·SNS는 필터에서 제외 (카드의 링크 버튼은 그대로 표시)
+const STREAM_PLATFORMS = ["chzzk", "soop", "twitch"];
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) =>
