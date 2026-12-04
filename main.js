@@ -187,16 +187,17 @@ $("#auditionSteps").innerHTML = AUDITION.steps
   const modal = $("#videoModal");
   const frame = $("#videoFrame");
   let lastFocus = null;
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const fmtDate = (s) => {
     const d = new Date(s);
     return isNaN(d) ? "" : `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
   };
-  const card = (v, clone) => `
+  const card = (v) => `
     <button type="button" class="video-card${v.short ? " short" : ""}" data-id="${esc(v.id)}" data-title="${esc(v.title)}" data-channel="${esc(v.channel)}"${v.short ? " data-short" : ""}
-      ${clone ? 'tabindex="-1" aria-hidden="true"' : `aria-label="${esc(v.channel)} - ${esc(v.title)} 재생"`}>
+      aria-label="${esc(v.channel)} - ${esc(v.title)} 재생">
       <span class="video-thumb">
-        <img src="https://i.ytimg.com/vi/${esc(v.id)}/${v.short ? "hqdefault" : "mqdefault"}.jpg" alt="" loading="lazy" width="320" height="180" />
+        <img src="https://i.ytimg.com/vi/${esc(v.id)}/${v.short ? "hqdefault" : "mqdefault"}.jpg" alt="" decoding="async" width="320" height="180" />
         <span class="video-play" aria-hidden="true"></span>
       </span>
       <span class="video-meta">
@@ -213,24 +214,65 @@ $("#auditionSteps").innerHTML = AUDITION.steps
       { label: "숏폼", items: list.filter((v) => v.short), cls: " shorts slow" },
     ].filter((r) => r.items.length);
     rowsBox.innerHTML = rows
-      .map(({ label, items: r, cls }) => `
+      .map(({ label, cls }) => `
       <p class="video-row-label container">${label}</p>
-      <div class="video-row${cls}">
-        <div class="video-track">
-          <div class="video-set">${r.map((v) => card(v, false)).join("")}</div>
-          <div class="video-set" aria-hidden="true">${r.map((v) => card(v, true)).join("")}</div>
-        </div>
-      </div>`)
+      <div class="video-row${cls}"><div class="video-track"></div></div>`)
       .join("");
     section.hidden = false;
-    // 화면 폭과 상관없이 일정한 속도(초당 약 45px)로 흐르도록 길이에 맞춰 시간 계산
-    requestAnimationFrame(() => {
-      rowsBox.querySelectorAll(".video-row").forEach((row) => {
-        const w = row.querySelector(".video-set").scrollWidth;
-        const speed = row.classList.contains("slow") ? 32 : 45;
-        row.style.setProperty("--dur", `${Math.max(20, Math.round(w / speed))}s`);
-      });
+    rowsBox.querySelectorAll(".video-row").forEach((row, i) => {
+      if (reduceMotion) {
+        // 움직임 줄이기 설정: 흐르지 않고 손으로 넘겨 보기
+        row.firstElementChild.innerHTML = rows[i].items.slice(0, 40).map(card).join("");
+      } else {
+        flow(row, rows[i].items, row.classList.contains("slow") ? 32 : 45);
+      }
     });
+  }
+
+  // 한 줄을 오른쪽→왼쪽으로 흘림. 화면에 필요한 만큼의 카드만 두고,
+  // 왼쪽으로 빠져나간 카드는 지우고 다음 영상을 오른쪽 끝에 붙여서 전체 목록을 차례로 보여줌
+  // (카드를 수백 개 한꺼번에 움직이면 브라우저가 버거워 끊기므로)
+  function flow(row, items, speed) {
+    const track = row.firstElementChild;
+    const tpl = document.createElement("template");
+    let next = 0, x = 0, last = 0, hover = false, focused = false, onScreen = true;
+
+    const fill = () => {
+      // 화면 폭 + 여유분(카드 몇 장)까지 오른쪽을 채워 둠 → 이미지가 미리 로드됨
+      const need = row.clientWidth + 900;
+      let end = track.lastElementChild ? track.lastElementChild.offsetLeft + track.lastElementChild.offsetWidth : 0;
+      while (end + x < need) {
+        tpl.innerHTML = card(items[next++ % items.length]).trim();
+        const el = track.appendChild(tpl.content.firstElementChild);
+        end = el.offsetLeft + el.offsetWidth;
+      }
+    };
+    fill();
+
+    row.addEventListener("mouseenter", () => (hover = true));
+    row.addEventListener("mouseleave", () => (hover = false));
+    row.addEventListener("focusin", (e) => (focused = e.target.matches(":focus-visible")));
+    row.addEventListener("focusout", () => (focused = false));
+    new IntersectionObserver(([en]) => (onScreen = en.isIntersecting)).observe(row);
+    window.addEventListener("resize", fill);
+
+    const tick = (t) => {
+      const dt = last ? Math.min(t - last, 100) : 0;
+      last = t;
+      if (onScreen && !hover && !focused && modal.hidden && !document.hidden) {
+        x -= (speed * dt) / 1000;
+        const first = track.firstElementChild;
+        const w = track.children[1] ? track.children[1].offsetLeft : first.offsetWidth;
+        if (-x >= w) {
+          first.remove();
+          x += w;
+          fill();
+        }
+        track.style.transform = `translate3d(${x.toFixed(2)}px,0,0)`;
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
   }
 
   function open(btn) {

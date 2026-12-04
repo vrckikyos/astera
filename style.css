@@ -209,12 +209,8 @@ h3 { font-size: 1.15rem; }
 .video-row { overflow: hidden; padding: 4px 0; }
 .video-row-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; color: var(--lav); }
 .video-row + .video-row-label { margin-top: 18px; }
-.video-track { display: flex; width: max-content; animation: video-flow var(--dur, 120s) linear infinite; }
-.video-row.slow .video-track { animation-delay: -15s; }
-.video-row:hover .video-track, .video-row:has(.video-card:focus-visible) .video-track,
-body.modal-open .video-track { animation-play-state: paused; }
-.video-set { display: flex; gap: 16px; padding-right: 16px; }
-@keyframes video-flow { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+/* 움직임은 main.js 가 처리 (보이는 카드만 두고 계속 이어 붙임) */
+.video-track { position: relative; display: flex; gap: 16px; width: max-content; will-change: transform; }
 
 .video-card { flex: none; width: 260px; display: flex; flex-direction: column; text-align: left; cursor: pointer;
   background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; padding: 0;
@@ -264,9 +260,7 @@ body.modal-open { overflow: hidden; }
 }
 /* 움직임 줄이기 설정을 켠 사용자: 흐르지 않고 손으로 넘겨 보기 */
 @media (prefers-reduced-motion: reduce) {
-  .video-track { animation: none; }
   .video-row { overflow-x: auto; }
-  .video-set[aria-hidden="true"] { display: none; }
 }
 
 /* 문의 */
