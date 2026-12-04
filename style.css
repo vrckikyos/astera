@@ -156,6 +156,7 @@ h3 { font-size: 1.15rem; }
   background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .partner-mark.has-logo { background: #fff; }
 .partner-mark img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+.partner-mark.fill img { padding: 0; object-fit: cover; }
 .partner-body { min-width: 0; }
 .partner-cat { font-size: 0.8rem; font-weight: 700; color: var(--sky); margin-bottom: 2px; }
 .partner h3 { font-size: 1.2rem; }

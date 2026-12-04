@@ -133,7 +133,7 @@ const initials = (s) => (/^[A-Za-z0-9]/.test(s) ? s.replace(/\s.*/, "").slice(0,
 $("#partnersGrid").innerHTML = PARTNERS.map((p) => {
   const host = p.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
   const mark = p.logo
-    ? `<div class="partner-mark has-logo"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고" loading="lazy" /></div>`
+    ? `<div class="partner-mark has-logo${p.logoFill ? " fill" : ""}"><img src="${esc(p.logo)}" alt="${esc(p.name)} 로고" loading="lazy" /></div>`
     : `<div class="partner-mark"><span>${esc(initials(p.nameEn || p.name))}</span></div>`;
   return `
   <a class="card partner" href="${esc(p.url)}" target="_blank" rel="noopener">

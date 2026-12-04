@@ -205,6 +205,8 @@ const PARTNERS = [
     nameEn: "",
     category: "녹음, 믹싱, 에디팅을 한번에",
     url: "https://www.bb88studio.com/",
+    logo: "images/partners/bb88-studio.png",
+    logoFill: true, // 로고 이미지에 자체 배경색이 있어서 칸을 꽉 채움
   },
   {
     name: "HGE Games",
