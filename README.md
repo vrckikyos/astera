@@ -39,6 +39,7 @@
 | `videos.json` | "Astera의 활동" 영상 목록. **자동으로 만들어지는 파일이라 직접 고치지 않습니다** |
 | `scripts/update-videos.ps1` | 유튜브 영상 목록을 모으는 스크립트 |
 | `scripts/serve.ps1` | 로컬 미리보기 서버 |
+| `scripts/build-single.ps1` | 홈페이지 전체를 HTML 파일 하나(`Astera_홈페이지.html`)로 묶음. 더블클릭으로 열거나 파일로 보낼 때 사용. 팔로워·영상은 만든 시점 기준으로 고정되고, 이 파일은 GitHub에 올리지 않음 |
 | `scripts/setup.ps1` | 새 PC 준비 (도구 설치, GitHub 로그인, 사이트 내려받기) |
 | `CLAUDE.md` | Claude가 자동으로 읽는 작업 규칙 |
 | `.github/workflows/update-followers.yml` | 매일 자정 팔로워 집계와 영상 목록 갱신을 실행하는 자동 작업 설정 |
