@@ -14,11 +14,14 @@
 #  - 크리에이터 사진 → 기본 이미지(별 + A, B …)
 #  - 로고와 나머지 소개 문구는 그대로
 
-param([switch]$Sample)
+#  - -FakeName "Stellar" 를 같이 주면 회사 이름 Astera 와 로고까지 가상 이름 · 글자 로고로 바꿈 (수업 제출용)
+#    예) build-single.ps1 -Sample -FakeName "Stellar" -FakeNameKo "스텔라"
+
+param([switch]$Sample, [string]$FakeName = "", [string]$FakeNameKo = "")
 
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
-$out = Join-Path $root $(if ($Sample) { "Astera_홈페이지_샘플.html" } else { "Astera_홈페이지.html" })
+$out = Join-Path $root $(if ($Sample -and $FakeName) { "${FakeName}_홈페이지_샘플.html" } elseif ($Sample) { "Astera_홈페이지_샘플.html" } else { "Astera_홈페이지.html" })
 $siteUrl = "https://vrckikyos.github.io/astera/"
 
 function Read-Text([string]$name) { [IO.File]::ReadAllText((Join-Path $root $name), [Text.Encoding]::UTF8) }
@@ -106,8 +109,36 @@ if ($Sample) {
   # 링크 미리보기용 정보·원본 주소 지우기
   $html = [regex]::Replace($html, '(?m)^\s*<meta property="og:image"[^\n]*\n', '')
 
+  # ---------- 회사 이름 · 로고를 가상 값으로 (-FakeName) ----------
+  if ($FakeName) {
+    $up = $FakeName.ToUpper()
+    $ko = $(if ($FakeNameKo) { $FakeNameKo } else { $FakeName })
+    # 로고 그림 → 글자 로고 (헤더 · 푸터 · 히어로), 파비콘 삭제
+    $html = [regex]::Replace($html, '(?m)^\s*<link rel="icon"[^\n]*\n', '')
+    $html = [regex]::Replace($html, '<img src="images/logo-mark\.png"[^>]*/>', '<span class="fake-mark" aria-hidden="true">✦</span>')
+    $html = [regex]::Replace($html, '<img src="images/logo-wordmark\.png"[^>]*/>', ('<span class="fake-wordmark">' + $up + '</span>'))
+    $html = [regex]::Replace($html, '<img src="images/logo\.png"[^>]*/>', ('<span class="fake-hero-logo"><span class="fake-hero-star" aria-hidden="true">✦</span><span class="fake-hero-name">' + $up + '</span><span class="fake-hero-sub">VIRTUAL ENTERTAINMENT</span></span>'))
+    foreach ($pair in @(@("Astera", $FakeName), @("ASTERA", $up), @("아스테라", $ko))) {
+      $html = $html.Replace($pair[0], $pair[1]); $dataJs = $dataJs.Replace($pair[0], $pair[1]); $mainJs = $mainJs.Replace($pair[0], $pair[1])
+    }
+    $extraCss += @'
+
+/* ===== 샘플: 가상 회사 글자 로고 ===== */
+.fake-mark { font-size: 1.6rem; line-height: 1; color: var(--sky); text-shadow: 0 0 12px rgba(151, 202, 245, 0.6); }
+.fake-wordmark { font-weight: 800; font-size: 1.15rem; letter-spacing: 0.22em;
+  background: linear-gradient(90deg, var(--sky), var(--lav)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.fake-hero-logo { display: inline-flex; flex-direction: column; align-items: center; gap: 10px; line-height: 1.1;
+  animation: float 6s ease-in-out infinite; filter: drop-shadow(0 0 28px rgba(151, 202, 245, 0.35)); }
+.fake-hero-star { font-size: clamp(4rem, 12vw, 7rem); color: var(--sky); text-shadow: 0 0 30px rgba(193, 155, 248, 0.6); }
+.fake-hero-name { font-size: clamp(2.6rem, 8vw, 4.6rem); font-weight: 800; letter-spacing: 0.18em;
+  background: linear-gradient(90deg, var(--sky), var(--peri), var(--lav)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.fake-hero-sub { font-size: clamp(0.75rem, 1.6vw, 1rem); font-weight: 600; letter-spacing: 0.3em; color: var(--peri); }
+@media (prefers-reduced-motion: reduce) { .fake-hero-logo { animation: none; } }
+'@
+  }
+
   # ---------- 가림 처리 ----------
-  $extraCss = @'
+  $extraCss += @'
 
 /* ===== 샘플: 가린 영역 ===== */
 .sample-mask { position: relative; }
@@ -162,7 +193,7 @@ $html = Set-Part $html '<link rel="stylesheet" href="style.css" />' ("<style>`n"
 $html = Set-Part $html '<script src="data.js"></script>' ("<script>`n" + (Protect-Script $embedJs) + "`n</script>`n  <script>`n" + (Protect-Script (Add-Images $dataJs)) + "`n</script>")
 $html = Set-Part $html '<script src="main.js"></script>' ("<script>`n" + (Protect-Script $mainJs) + "`n</script>" + $(if ($afterJs) { "`n  <script>`n" + (Protect-Script $afterJs) + "`n</script>" } else { "" }))
 $stamp = [DateTime]::UtcNow.AddHours(9).ToString("yyyy-MM-dd HH:mm")
-$note = if ($Sample) { "Astera 홈페이지 샘플 ($stamp KST 생성)" } else { "Astera 홈페이지 단일 파일 ($stamp KST 생성, 원본: $siteUrl)" }
+$note = if ($Sample -and $FakeName) { "$FakeName 홈페이지 샘플 ($stamp KST 생성)" } elseif ($Sample) { "Astera 홈페이지 샘플 ($stamp KST 생성)" } else { "Astera 홈페이지 단일 파일 ($stamp KST 생성, 원본: $siteUrl)" }
 $html = $html.Replace("<head>", "<head>`n  <!-- $note -->")
 
 [IO.File]::WriteAllText($out, $html, (New-Object Text.UTF8Encoding $false))
