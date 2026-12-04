@@ -199,6 +199,8 @@ const PARTNERS = [
     nameEn: "",
     category: "버추얼 팬덤 플랫폼",
     url: "https://www.fancity.io/",
+    logo: "images/partners/fancity.png",
+    logoFill: true, // 로고 이미지에 자체 배경색이 있어서 칸을 꽉 채움
   },
   {
     name: "BB88 Studio",
