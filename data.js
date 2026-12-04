@@ -24,7 +24,7 @@ const SITE = {
     cafe: "https://cafe.naver.com/projectuniversee",
   },
   // 하단 사업자 정보 (필요 시 작성)
-  footerInfo: "Astera | 대표: 오우주 | 사업자등록번호: 610-44-00946 | 주소: 서울시 금천구",
+  footerInfo: "Astera | 대표: 오우주 | 사업자등록번호: 610-44-00946 | 주소: 서울특별시 금천구 가산디지털1로 70 910호",
 };
 
 const STATS = [
