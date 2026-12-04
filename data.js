@@ -29,7 +29,7 @@ const SITE = {
 
 const STATS = [
   { value: "8", label: "소속 크리에이터" },
-  { value: "4", label: "활동 플랫폼" },
+  { value: "2", label: "활동 플랫폼" },
   { value: "120K+", label: "누적 팔로워" },
   { value: "24/7", label: "운영 지원" },
 ];
