@@ -1,5 +1,34 @@
 /* Astera 홈페이지 렌더링 스크립트 — 내용 수정은 data.js 에서 하세요 */
 
+/* ---------- 페이지를 열면 항상 맨 위에서 시작 ----------
+   브라우저가 이전에 보던 위치를 기억해 그 자리로 가는 것을 끔.
+   단, #audition 처럼 특정 섹션 주소를 처음 열었을 때는 그 섹션으로 이동 (새로고침·뒤로가기는 맨 위) */
+(function startAtTop() {
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  const nav = performance.getEntriesByType("navigation")[0];
+  const type = nav ? nav.type : "navigate";
+  if (location.hash && type === "navigate") return;
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  let touched = false; // 사용자가 이미 스크롤을 시작했으면 다시 끌어올리지 않음
+  ["wheel", "touchstart", "keydown", "mousedown"].forEach((e) =>
+    window.addEventListener(e, () => (touched = true), { once: true, passive: true }));
+  const top = () => window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  top();
+  window.addEventListener("load", () => { if (!touched) top(); }, { once: true });
+})();
+
+// 메뉴·버튼(#소개, #오디션 …)을 눌러도 주소창에 #가 붙지 않게: 나중에 주소로 다시 열었을 때 중간부터 뜨지 않도록
+document.addEventListener("click", (e) => {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const id = a.getAttribute("href").slice(1);
+  const target = id ? document.getElementById(id) : null;
+  if (!target && id) return;
+  e.preventDefault();
+  if (id === "home" || !target) window.scrollTo({ top: 0 });
+  else target.scrollIntoView();
+});
+
 const PLATFORMS = {
   chzzk:     { label: "CHZZK",     color: "#00ffa3", text: "#04140d" },
   soop:      { label: "SOOP",      color: "#2f6bff", text: "#fff" },
