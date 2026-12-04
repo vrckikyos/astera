@@ -165,4 +165,4 @@ irm https://raw.githubusercontent.com/vrckikyos/astera/main/scripts/setup.ps1 | 
 - [ ] 크리에이터 프로필 사진, 소개, 태그, 방송 시간 넣기
 - [ ] 멜리고·팬시티·BB88 Studio 로고 받기 (현재는 이름 첫 글자 표시)
 - [ ] `SITE.description`의 "디자인" 표현 검토
-- [ ] 코멧 유튜브 링크 확인 (현재 "코멧 다시보기" 채널)
+- [x] 코멧 유튜브 링크 확인 → "코멧 다시보기" 채널이 코멧 채널이 맞음 (2026-12-04 확인)
