@@ -22,6 +22,7 @@ const SITE = {
     x: "https://x.com/astera_0824?s=11",
     youtube: "https://www.youtube.com/@%EC%95%84%EC%8A%A4%ED%85%8C%EB%9D%BC0824", // @아스테라0824
     cafe: "https://cafe.naver.com/projectuniversee",
+    instagram: "https://www.instagram.com/astera_official_/",
   },
   // 하단 사업자 정보 (필요 시 작성)
   footerInfo: "Astera | 대표: 오우주 | 사업자등록번호: 610-44-00946 | 주소: 서울특별시 금천구 가산디지털1로 70 910호",
