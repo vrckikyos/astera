@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-05T00:59:11+09:00",
+  "updatedAt": "2026-12-06T00:41:36+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "JKV-8oMqcIw",
+      "title": "🌸⭐ 【Live】짧은 노래뱅!【2026.12.05】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-05T15:24:22Z"
+    },
     {
       "id": "snIU0Bn7GOg",
       "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅【2026.11.29】",
@@ -2094,13 +2101,6 @@
       "channel": "노아란",
       "short": false,
       "publishedAt": "2026-06-01T13:15:01Z"
-    },
-    {
-      "id": "xDwREZTHzIk",
-      "title": "세랑이의 모든 것을 알려줄게! 버튜버 30문답 💖 #버튜버챌린지 #30문답 #세랑",
-      "channel": "세랑",
-      "short": false,
-      "publishedAt": "2026-06-01T02:30:12Z"
     }
   ]
 }
