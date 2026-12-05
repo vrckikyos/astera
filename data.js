@@ -33,7 +33,7 @@ const STATS = [
   { value: "2", label: "활동 플랫폼" },
   // 누적 팔로워는 followers.json(매일 자동 갱신)의 합계로 자동 교체됩니다. 아래 값은 불러오기 실패 시 표시용.
   { value: "24K+", label: "누적 팔로워", key: "followers" },
-  { value: "24/7", label: "운영 지원" },
+  { value: "24/7", label: "연락 응대" },
 ];
 
 // 소속 크리에이터
