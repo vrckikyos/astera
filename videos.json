@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-06T00:41:36+09:00",
+  "updatedAt": "2026-12-07T00:42:53+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "s8ywoCOgEbU",
+      "title": "🌸⭐ 【Live】먼지의 스케치북 게시!!!【2026.12.06】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-06T12:55:38Z"
+    },
+    {
+      "id": "drLe_Qazqyk",
+      "title": "아씨 내가 맞잖아ㅡ",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-06T09:00:21Z"
+    },
     {
       "id": "JKV-8oMqcIw",
       "title": "🌸⭐ 【Live】짧은 노래뱅!【2026.12.05】",
@@ -2061,13 +2075,6 @@
       "publishedAt": "2026-06-11T11:32:33Z"
     },
     {
-      "id": "AqjxB7_DDRI",
-      "title": "이성친구 어디까지 가능? #shorts",
-      "channel": "조아라",
-      "short": true,
-      "publishedAt": "2026-06-11T03:00:15Z"
-    },
-    {
       "id": "hAQ7QevEeKI",
       "title": "공겜(?)합방 데이! 디바우어 + 아노말리 엑시트 (w.데끼, 이쥐, 조윤) [풀영상]",
       "channel": "코멧",
@@ -2094,13 +2101,6 @@
       "channel": "코멧",
       "short": false,
       "publishedAt": "2026-06-04T17:04:43Z"
-    },
-    {
-      "id": "QA6Xq2egW_M",
-      "title": "노아란-빌려줄게(신용재)",
-      "channel": "노아란",
-      "short": false,
-      "publishedAt": "2026-06-01T13:15:01Z"
     }
   ]
 }
