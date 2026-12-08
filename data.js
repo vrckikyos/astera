@@ -57,7 +57,7 @@ const STREAMERS = [
   {
     name: "노아란",
     nameEn: "Roharan",
-    photo: "",
+    photo: "images/streamers/roharan.png",
     color: "#a9b5f6",
     intro: "",
     tags: [],
@@ -96,7 +96,7 @@ const STREAMERS = [
   {
     name: "코멧",
     nameEn: "Comet",
-    photo: "",
+    photo: "images/streamers/comet.png",
     color: "#8fb8ff",
     intro: "",
     tags: [],
@@ -122,7 +122,7 @@ const STREAMERS = [
   {
     name: "멜린",
     nameEn: "Melin",
-    photo: "",
+    photo: "images/streamers/melin.png",
     color: "#d8a8f5",
     intro: "",
     tags: [],
