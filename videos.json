@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-08T01:01:43+09:00",
+  "updatedAt": "2026-12-09T00:58:58+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "tRYSKhmX2NE",
+      "title": "🌸⭐ 【Live】겜순이 먼지 on【2026.12.06】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-08T14:14:30Z"
+    },
+    {
+      "id": "WEnHF9Z2EQ0",
+      "title": "🌸⭐ 【Live】겜순이 먼지 on【2026.12.06】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-08T13:06:17Z"
+    },
+    {
+      "id": "OzFh4KqOhhw",
+      "title": "이거 검 강화하는 게임이라매.. 강화가 안되는데? [풀영상]",
+      "channel": "코멧",
+      "short": false,
+      "publishedAt": "2026-12-07T16:14:27Z"
+    },
     {
       "id": "qWOGieaNBzA",
       "title": "🌸⭐ 【Live】돌아온 카페탐방 하는 날!【2026.12.06】",
@@ -2080,27 +2101,6 @@
       "channel": "이귤락",
       "short": true,
       "publishedAt": "2026-06-13T10:00:29Z"
-    },
-    {
-      "id": "hAQ7QevEeKI",
-      "title": "공겜(?)합방 데이! 디바우어 + 아노말리 엑시트 (w.데끼, 이쥐, 조윤) [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-06-09T12:12:33Z"
-    },
-    {
-      "id": "jBt3N6UrlWs",
-      "title": "미브 나왔따! 미브 뽑으러 간다! 새 스토리도 본다! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-06-09T11:44:54Z"
-    },
-    {
-      "id": "mz1H8X0LwB0",
-      "title": "자동차는 굴러가면 되는거 아닌가요?",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-06-06T10:00:23Z"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T00:53:02+09:00",
-  "total": 24401,
+  "updatedAt": "2026-12-09T00:49:57+09:00",
+  "total": 24433,
   "byPlatform": {
     "soop": 7103,
-    "chzzk": 3872,
-    "youtube": 13426
+    "chzzk": 3888,
+    "youtube": 13442
   },
   "creators": [
     {
@@ -14,23 +14,23 @@
     },
     {
       "name": "노아란",
-      "soop": 2159,
-      "youtube": 612
+      "soop": 2157,
+      "youtube": 613
     },
     {
       "name": "이귤락",
-      "soop": 1775,
+      "soop": 1777,
       "youtube": 4960
     },
     {
       "name": "푸르다",
-      "chzzk": 602,
-      "youtube": 218
+      "chzzk": 606,
+      "youtube": 223
     },
     {
       "name": "코멧",
-      "chzzk": 1056,
-      "youtube": 833
+      "chzzk": 1065,
+      "youtube": 834
     },
     {
       "name": "세랑",
@@ -40,12 +40,12 @@
     {
       "name": "멜린",
       "chzzk": 275,
-      "youtube": 193
+      "youtube": 192
     },
     {
       "name": "우주최강먼지",
-      "chzzk": 1157,
-      "youtube": 1370
+      "chzzk": 1160,
+      "youtube": 1380
     }
   ]
 }
