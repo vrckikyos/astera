@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-09T00:58:58+09:00",
+  "updatedAt": "2026-12-10T01:36:43+09:00",
   "source": "api",
   "videos": [
     {
+      "id": "WEnHF9Z2EQ0",
+      "title": "🌸⭐ 【Live】롤토체스!【2026.12.08】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-09T03:34:13Z"
+    },
+    {
       "id": "tRYSKhmX2NE",
-      "title": "🌸⭐ 【Live】겜순이 먼지 on【2026.12.06】",
+      "title": "🌸⭐ 【Live】유로트럭!【2026.12.08】",
       "channel": "우주최강먼지",
       "short": false,
       "publishedAt": "2026-12-08T14:14:30Z"
-    },
-    {
-      "id": "WEnHF9Z2EQ0",
-      "title": "🌸⭐ 【Live】겜순이 먼지 on【2026.12.06】",
-      "channel": "우주최강먼지",
-      "short": false,
-      "publishedAt": "2026-12-08T13:06:17Z"
     },
     {
       "id": "OzFh4KqOhhw",
@@ -25,7 +25,7 @@
     },
     {
       "id": "qWOGieaNBzA",
-      "title": "🌸⭐ 【Live】돌아온 카페탐방 하는 날!【2026.12.06】",
+      "title": "🌸⭐ 【Live】돌아온 카페탐방 하는 날!【2026.12.07】",
       "channel": "우주최강먼지",
       "short": false,
       "publishedAt": "2026-12-07T13:05:34Z"
