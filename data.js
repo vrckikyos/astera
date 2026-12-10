@@ -44,7 +44,7 @@ const STREAMERS = [
   {
     name: "조아라",
     nameEn: "Joara",
-    photo: "",
+    photo: "images/streamers/joara.png",
     color: "#97caf5",
     intro: "",
     tags: [],
