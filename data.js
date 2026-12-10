@@ -193,6 +193,8 @@ const PARTNERS = [
     nameEn: "",
     category: "올인원 3D 방송 툴",
     url: "https://kr.ftsame.com/",
+    logo: "images/partners/meligo.png",
+    logoFill: true, // 로고 이미지에 자체 배경색이 있어서 칸을 꽉 채움
   },
   {
     name: "팬시티",
