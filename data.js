@@ -109,7 +109,7 @@ const STREAMERS = [
   {
     name: "세랑",
     nameEn: "Serang",
-    photo: "",
+    photo: "images/streamers/serang.png",
     color: "#b7a6ff",
     intro: "",
     tags: [],
