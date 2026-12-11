@@ -4,7 +4,7 @@
 
 | 항목 | 주소 |
 |---|---|
-| 공개 사이트 | https://vrckikyos.github.io/astera/ |
+| 공개 사이트 | https://www.asteramcn.com/ |
 | GitHub 저장소 | https://github.com/vrckikyos/astera (공개) |
 | 자동 작업 실행 기록 | https://github.com/vrckikyos/astera/actions |
 
