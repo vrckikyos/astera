@@ -17,7 +17,8 @@
   <link rel="icon" type="image/png" href="images/logo-mark.png" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="style.css" />
+  <!-- 파일을 고친 뒤에는 ?v= 숫자를 올려야 방문자 브라우저가 예전 파일 대신 새 파일을 받음 -->
+  <link rel="stylesheet" href="style.css?v=20261211" />
 </head>
 <body>
   <canvas id="starfield" aria-hidden="true"></canvas>
@@ -32,7 +33,7 @@
     <nav class="nav-links" id="navLinks">
       <a href="#about">소개</a>
       <a href="#creators">크리에이터</a>
-      <a href="#music">노래</a>
+      <a href="#music">음악</a>
       <a href="#services">지원 프로그램</a>
       <a href="#partners">협업사</a>
       <a href="#news">소식</a>
@@ -80,11 +81,11 @@
       </div>
     </section>
 
-    <!-- ===== 노래 (data.js 의 SONGS) ===== -->
+    <!-- ===== 음악 (data.js 의 SONGS) ===== -->
     <section class="section" id="music" hidden>
       <div class="container">
         <p class="eyebrow">MUSIC</p>
-        <h2>Astera의 노래</h2>
+        <h2>Astera의 음악</h2>
         <p class="lead">소속 크리에이터가 직접 부른 커버곡을 모았습니다. 곡을 누르면 바로 들을 수 있어요.</p>
         <div class="music-bar">
           <div class="filters song-filters" id="songFilters" role="tablist" aria-label="크리에이터별 노래"></div>
@@ -195,7 +196,7 @@
     </div>
   </footer>
 
-  <script src="data.js"></script>
-  <script src="main.js"></script>
+  <script src="data.js?v=20261211"></script>
+  <script src="main.js?v=20261211"></script>
 </body>
 </html>
