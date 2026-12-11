@@ -19,7 +19,7 @@ const SITE = {
   businessEmail: "cv@crevizu.com",  // 광고/제휴 문의
   // 치지직 방송 상태를 실시간으로 확인해 주는 Cloudflare 워커 주소 (cloudflare/live-worker.js).
   // 비워 두면 치지직은 GitHub가 약 10분마다 확인한 결과(live.json)를 사용합니다.
-  liveApi: "",
+  liveApi: "https://astera-live.sirayuki.workers.dev/",
   auditionForm: "https://forms.gle/P2KTXJ9x7coynuEo6", // 오디션 지원서 (구글폼)
   socials: {
     x: "https://x.com/astera_0824?s=11",
