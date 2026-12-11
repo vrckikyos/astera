@@ -354,3 +354,17 @@ body.modal-open { overflow: hidden; }
 .footer-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .footer-links a:hover { color: var(--text); }
 @media (max-width: 600px) { .guide-card { padding: 22px 20px; } }
+
+/* 메뉴가 많아져서(굿즈샵 추가) 좁은 PC 화면에서는 휴대폰처럼 ☰ 메뉴로 접음 */
+.logo { flex-shrink: 0; }
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1240px) { .nav-links { gap: 20px; } }
+@media (max-width: 1100px) {
+  .nav-toggle { display: block; }
+  .nav-links { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0;
+    background: #06061a; border-bottom: 1px solid var(--line); display: none; padding: 10px 0 20px;
+    box-shadow: 0 100vmax 0 100vmax rgba(3, 3, 15, 0.72); }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 12px; }
+  .nav { background: rgba(6, 6, 26, 0.82); backdrop-filter: blur(12px); }
+}

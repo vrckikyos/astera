@@ -2,7 +2,7 @@
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const LABELS = { x: "X", youtube: "YouTube", cafe: "팬카페", instagram: "Instagram", tiktok: "TikTok", chzzk: "CHZZK", soop: "SOOP", twitch: "Twitch" };
+const LABELS = { x: "X", youtube: "YouTube", cafe: "팬카페", instagram: "Instagram", shop: "굿즈샵", tiktok: "TikTok", chzzk: "CHZZK", soop: "SOOP", twitch: "Twitch" };
 
 document.querySelectorAll("[data-site]").forEach((el) => (el.textContent = SITE[el.dataset.site] ?? ""));
 $("#year").textContent = new Date().getFullYear();

@@ -38,6 +38,7 @@ const PLATFORMS = {
   instagram: { label: "Instagram", color: "#e1306c", text: "#fff" },
   tiktok:    { label: "TikTok",    color: "#25f4ee", text: "#000" },
   cafe:      { label: "팬카페",    color: "#03c75a", text: "#fff" },
+  shop:      { label: "굿즈샵",    color: "#c19bf8", text: "#0b0a24" },
 };
 // 방송 플랫폼(필터 버튼에 표시) — 유튜브·SNS는 필터에서 제외 (카드의 링크 버튼은 그대로 표시)
 const STREAM_PLATFORMS = ["chzzk", "soop", "twitch"];
