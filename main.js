@@ -140,7 +140,7 @@ $("#filters").innerHTML =
 $("#filters").addEventListener("click", (e) => {
   const btn = e.target.closest(".chip");
   if (!btn) return;
-  document.querySelectorAll(".chip").forEach((b) => b.classList.toggle("active", b === btn));
+  $("#filters").querySelectorAll(".chip").forEach((b) => b.classList.toggle("active", b === btn));
   const f = btn.dataset.filter;
   document.querySelectorAll(".creator").forEach((card) => {
     card.hidden = f !== "all" && !card.dataset.platforms.split(" ").includes(f);
@@ -208,6 +208,61 @@ $("#auditionReq").innerHTML = AUDITION.requirements.map((r) => `<li>${esc(r)}</l
 $("#auditionSteps").innerHTML = AUDITION.steps
   .map((s, i) => `<li><span class="num">STEP ${i + 1}</span>${esc(s)}</li>`)
   .join("");
+
+/* ---------- 노래 (data.js 의 SONGS → 크리에이터별로 골라 보기, 전체 재생은 유튜브로 이어서 재생) ---------- */
+(function music() {
+  if (typeof SONGS === "undefined" || !SONGS.length) return;
+  const PAGE = 8; // 처음에 보여줄 곡 수 (더 보기로 펼침)
+  const grid = $("#songGrid"), more = $("#songMore"), playAll = $("#songPlayAll"), bar = $("#songFilters");
+  let filter = "all", expanded = false;
+
+  // 노래가 있는 크리에이터만 필터 버튼으로 (크리에이터 목록 순서대로)
+  const singers = STREAMERS.map((c) => c.name).filter((n) => SONGS.some((s) => s.singer.includes(n)));
+  const list = () => (filter === "all" ? SONGS : SONGS.filter((s) => s.singer.includes(filter)));
+  bar.innerHTML =
+    `<button class="chip active" data-song-filter="all">전체 <small>${SONGS.length}</small></button>` +
+    singers.map((n) => `<button class="chip" data-song-filter="${esc(n)}">${esc(n)} <small>${SONGS.filter((s) => s.singer.includes(n)).length}</small></button>`).join("");
+
+  const card = (s) => {
+    const title = s.artist ? `${s.title} - ${s.artist}` : s.title;
+    return `
+    <button type="button" class="song-card" data-id="${esc(s.id)}" data-title="${esc(title)}" data-channel="${esc(s.singer)}"
+      aria-label="${esc(s.singer)} - ${esc(title)} 재생">
+      <span class="video-thumb">
+        <img src="https://i.ytimg.com/vi/${esc(s.id)}/mqdefault.jpg" alt="" loading="lazy" decoding="async" width="320" height="180" />
+        <span class="video-play" aria-hidden="true"></span>
+      </span>
+      <span class="song-meta">
+        <span class="video-channel">${esc(s.singer)}</span>
+        <span class="song-title">${esc(s.title)}</span>
+        ${s.artist ? `<span class="song-artist">${esc(s.artist)}</span>` : ""}
+      </span>
+    </button>`;
+  };
+
+  function render() {
+    const items = list();
+    grid.innerHTML = (expanded ? items : items.slice(0, PAGE)).map(card).join("");
+    more.hidden = expanded || items.length <= PAGE;
+    more.textContent = `더 보기 (${items.length - PAGE}곡)`;
+    const ids = items.slice(0, 50).map((s) => s.id).join(",");
+    playAll.href = `https://www.youtube.com/watch_videos?video_ids=${ids}`;
+    playAll.textContent = `▶ ${filter === "all" ? "전체" : filter} 노래 이어서 듣기`;
+  }
+
+  bar.addEventListener("click", (e) => {
+    const btn = e.target.closest(".chip");
+    if (!btn) return;
+    bar.querySelectorAll(".chip").forEach((b) => b.classList.toggle("active", b === btn));
+    filter = btn.dataset.songFilter;
+    expanded = false;
+    render();
+  });
+  more.addEventListener("click", () => { expanded = true; render(); });
+
+  render();
+  $("#music").hidden = false;
+})();
 
 /* ---------- 영상 (videos.json → 오른쪽에서 왼쪽으로 흐르는 줄, 누르면 페이지 안에서 재생) ---------- */
 (function videos() {
@@ -324,8 +379,9 @@ $("#auditionSteps").innerHTML = AUDITION.steps
     lastFocus?.focus({ preventScroll: true });
   }
 
-  rowsBox.addEventListener("click", (e) => {
-    const btn = e.target.closest(".video-card");
+  // 영상 줄과 노래 목록의 카드를 누르면 같은 재생 창에서 재생
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".video-card, .song-card");
     if (btn) open(btn);
   });
   modal.addEventListener("click", (e) => { if (e.target.closest("[data-close]")) close(); });
