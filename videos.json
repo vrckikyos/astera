@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-11T01:35:41+09:00",
+  "updatedAt": "2026-12-12T01:27:23+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "5BOJ69-kFSE",
+      "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅!【2026.12.10】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-10T16:23:46Z"
+    },
     {
       "id": "jpdEAIca620",
       "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅!【2026.12.10】",
@@ -31,18 +38,18 @@
       "publishedAt": "2026-12-09T03:34:13Z"
     },
     {
+      "id": "MfgcHL1YqEI",
+      "title": "태양물고기 (윤하) | cover. 코멧",
+      "channel": "코멧",
+      "short": false,
+      "publishedAt": "2026-12-08T15:00:37Z"
+    },
+    {
       "id": "tRYSKhmX2NE",
       "title": "🌸⭐ 【Live】유로트럭!【2026.12.08】",
       "channel": "우주최강먼지",
       "short": false,
       "publishedAt": "2026-12-08T14:14:30Z"
-    },
-    {
-      "id": "OzFh4KqOhhw",
-      "title": "이거 검 강화하는 게임이라매.. 강화가 안되는데? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-12-07T16:14:27Z"
     },
     {
       "id": "qWOGieaNBzA",
@@ -353,13 +360,6 @@
       "publishedAt": "2026-11-08T19:25:01Z"
     },
     {
-      "id": "cM2Iwv0VYt4",
-      "title": "파피몰뇌 붕어의 파피 플레이타임 1.. 파피가 파란애야? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-11-08T15:53:12Z"
-    },
-    {
       "id": "tFdC5iVxDM0",
       "title": "아니 말 걸지 마세요!",
       "channel": "우주최강먼지",
@@ -542,13 +542,6 @@
       "publishedAt": "2026-10-27T16:08:54Z"
     },
     {
-      "id": "vJMt6iEIunc",
-      "title": "바이오하자드 7 : 레지던트 이블 3일차! 샷건은 뺏겼지만.... [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-10-27T14:28:20Z"
-    },
-    {
       "id": "cy9QMMeTN4k",
       "title": "🌸⭐ 【Live】랭크하러 잠깐【2026.10.27】",
       "channel": "우주최강먼지",
@@ -603,27 +596,6 @@
       "channel": "우주최강먼지",
       "short": false,
       "publishedAt": "2026-10-25T20:06:38Z"
-    },
-    {
-      "id": "6fLsxVKNjOY",
-      "title": "바이오하자드 7 : 레지던트 이블 2일차! 샷건이 생겼다...! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-10-25T16:03:54Z"
-    },
-    {
-      "id": "YADbSdSvXNM",
-      "title": "The \"Make\"",
-      "channel": "코멧",
-      "short": true,
-      "publishedAt": "2026-10-25T15:26:26Z"
-    },
-    {
-      "id": "sGB3lJhgSPE",
-      "title": "진짜로 다시 돌아가는 코튜브! 바이오하자드 7 : 레지던트 이블.. 1일차! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-10-25T13:21:00Z"
     },
     {
       "id": "GPzNshfah9k",
@@ -988,48 +960,6 @@
       "channel": "우주최강먼지",
       "short": false,
       "publishedAt": "2026-09-24T03:44:14Z"
-    },
-    {
-      "id": "96_ReClx2-s",
-      "title": "사세행 S맵! 제약 플레이 미션이 들어왔다!!! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T20:47:35Z"
-    },
-    {
-      "id": "0M413rF07C0",
-      "title": "1000일 기념! 오리지널 공개 및 유입설명회!  [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T19:48:08Z"
-    },
-    {
-      "id": "nZuPRv2elZA",
-      "title": "생일기념! 커스드 디지캠?! 저주받은 카메라...무섭더라 [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T19:20:22Z"
-    },
-    {
-      "id": "zWsF0i1N_qs",
-      "title": "벡터 돌파 훈장 코팅 마감 코앞에서 코팅하기 [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T19:17:54Z"
-    },
-    {
-      "id": "dvLg67zlTEg",
-      "title": "포코피아 8일차! 엔딩을 향한 여정... [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T18:58:06Z"
-    },
-    {
-      "id": "Sd02qwTUVuQ",
-      "title": "포코피아 9일차! 드디어 엔딩! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-09-23T18:53:31Z"
     },
     {
       "id": "yCSUeUbtccc",
@@ -1424,62 +1354,6 @@
       "publishedAt": "2026-08-22T03:44:03Z"
     },
     {
-      "id": "yE_IC_Uc4rc",
-      "title": "사세행 EX맵! 힐러 없이 깨보려구 했는데요오.... [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T14:15:04Z"
-    },
-    {
-      "id": "VqWinPC31TU",
-      "title": "무릉 마지막 스토리 마저 밀기! 나..최애 혹시 아다시르야..? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T14:11:21Z"
-    },
-    {
-      "id": "cdx7cAMZ2Fo",
-      "title": "결 가챠 + 무릉 마지막 지역 스토리 밀기! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T13:59:16Z"
-    },
-    {
-      "id": "ogx5yVOO8aU",
-      "title": "스포^^ 왕 하고 첸 둘 다 풀잠함^^ 왕 가챠 및 사세행 이벤트! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T13:37:46Z"
-    },
-    {
-      "id": "bTdgCUQ_6Sg",
-      "title": "포코피아 7일차~! 이 건물을...제가요? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T13:35:43Z"
-    },
-    {
-      "id": "2IT4SmoZjF4",
-      "title": "명일방주 6.5주년 같이보기 + 꾸장녀(?)와 함께하는 포켓몬 바이올렛 [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T13:19:09Z"
-    },
-    {
-      "id": "Aj73_-87GaU",
-      "title": "나 내가 박치인줄 몰랐지 뭐야.. 새로나온 리듬 천국! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T13:14:31Z"
-    },
-    {
-      "id": "NlaHIMrx3Zc",
-      "title": "파....칭코 로그라이크가...뭐에요...? 페글린 해보는 날! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-08-20T12:49:12Z"
-    },
-    {
       "id": "mItU2CrdHw8",
       "title": "🌸⭐ 【Live】잇쇼니 츠쿠루 플리뱅【2026.08.20】",
       "channel": "우주최강먼지",
@@ -1802,20 +1676,6 @@
       "publishedAt": "2026-07-17T06:31:12Z"
     },
     {
-      "id": "6xrTZR_VSwU",
-      "title": "엔드필드 - 카뮤 가챠 및 카뮤 스토리 보는 날! 뭐? 남리자로 보면 재미있다고? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-16T16:58:21Z"
-    },
-    {
-      "id": "XpsJaYuhBww",
-      "title": "명일방주 - 젤리들 착석하세요!! 티티 EX맵 하러갑니다.  [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-16T10:54:21Z"
-    },
-    {
       "id": "LfQZeXp9V5I",
       "title": "Vaundy - 무희(踊り子)  Live Cover #우주최강먼지 #버튜버 #치지직스트리머 #노래 #cover #바운디 #vaundy #무희 #踊り子",
       "channel": "우주최강먼지",
@@ -1830,53 +1690,11 @@
       "publishedAt": "2026-07-15T13:30:22Z"
     },
     {
-      "id": "eJw-Uq_aNLk",
-      "title": "인생게임! w. 조윤, 러비비, 이쥐 [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T13:25:33Z"
-    },
-    {
-      "id": "97qRd7YOB-s",
-      "title": "오랜만의 룰렛데이! 크립트 오브 네크로 댄서 해보는 날! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T12:45:30Z"
-    },
-    {
-      "id": "cdmLhe91nG0",
-      "title": "멧챠 카멜레온(w.러비비, 데끼, 조윤, 이쥐) / 2부 테트리스 / 3부 갓필드  [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T12:39:49Z"
-    },
-    {
-      "id": "pytG0L6QLPE",
-      "title": "엔드필드 - 카뮤 가챠 및 카뮤 스토리 보는 날! 뭐? 남리자로 보면 재미있다고? [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T11:41:22Z"
-    },
-    {
       "id": "9t1TUBr5AV4",
       "title": "방송에선 절대 못 본 버튜버들의 현실 여행",
       "channel": "이귤락",
       "short": false,
       "publishedAt": "2026-07-15T11:30:07Z"
-    },
-    {
-      "id": "wdht39pHqT4",
-      "title": "명일방주 - 티티 가챠 및 이벤트 / 엔드필드 - 협약 먹어보기! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T11:19:10Z"
-    },
-    {
-      "id": "NxdJJtpKo-Y",
-      "title": "포코피아 6일차~ 빨간 포켓몬을 만났어! [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-07-15T10:49:45Z"
     },
     {
       "id": "J0jYGThS9CY",
@@ -2026,27 +1844,6 @@
       "publishedAt": "2026-06-26T03:10:10Z"
     },
     {
-      "id": "smOQRfB4wx4",
-      "title": "애매한 초능력 월드컥 + 명일방주 보스러시 멸망전 + 엔드필드 새 컨텐츠 뇸뇸 [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-06-22T16:15:25Z"
-    },
-    {
-      "id": "7h_3nhI9dzA",
-      "title": "RE:활협전 - 아니 근데 또 죽어요? 이렇게?  [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-06-22T11:09:20Z"
-    },
-    {
-      "id": "BTMbJ2n21zY",
-      "title": "명일방주 - 보스러시 하는 날! 근데 배가 날 가로 막아.. [풀영상]",
-      "channel": "코멧",
-      "short": false,
-      "publishedAt": "2026-06-22T11:08:42Z"
-    },
-    {
       "id": "VWk8eQ204I0",
       "title": "KageBow - 開拓者(개척자) Live Cover #우주최강먼지 #버튜버 #치지직스트리머 #노래 #cover #KageBow #開拓者 #ai노래 #이랏샤이",
       "channel": "우주최강먼지",
@@ -2101,6 +1898,209 @@
       "channel": "우주최강먼지",
       "short": true,
       "publishedAt": "2026-06-17T02:00:00Z"
+    },
+    {
+      "id": "I3IgbQtTeek",
+      "title": "우리가 카페 가서 하는 생각 다 똑같음 #카페문화 #공감 #선택",
+      "channel": "이귤락",
+      "short": true,
+      "publishedAt": "2026-06-13T10:00:29Z"
+    },
+    {
+      "id": "mz1H8X0LwB0",
+      "title": "자동차는 굴러가면 되는거 아닌가요?",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-06-06T10:00:23Z"
+    },
+    {
+      "id": "QA6Xq2egW_M",
+      "title": "노아란-빌려줄게(신용재)",
+      "channel": "노아란",
+      "short": false,
+      "publishedAt": "2026-06-01T13:15:01Z"
+    },
+    {
+      "id": "xDwREZTHzIk",
+      "title": "세랑이의 모든 것을 알려줄게! 버튜버 30문답 💖 #버튜버챌린지 #30문답 #세랑",
+      "channel": "세랑",
+      "short": false,
+      "publishedAt": "2026-06-01T02:30:12Z"
+    },
+    {
+      "id": "2A1xZ1wjLKs",
+      "title": "EP.1 멜린이 진화【더빙만화】",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-05-28T08:00:30Z"
+    },
+    {
+      "id": "LOu5WxbkmPc",
+      "title": "시시한 청춘에 남기는 노래 【Melin Cover】",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-05-22T09:00:38Z"
+    },
+    {
+      "id": "KuN4tfW4Juc",
+      "title": "🚨고막주의🚨 전설의 파란 괴물 등장... 저한테 왜 이러세요😭 | 아오오니 1탄",
+      "channel": "세랑",
+      "short": false,
+      "publishedAt": "2026-05-22T01:09:29Z"
+    },
+    {
+      "id": "cvissU5NHWE",
+      "title": "인터넷에서 정모하면 만날 수 있는 사람들",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-05-15T10:00:59Z"
+    },
+    {
+      "id": "0UfN5bShHQI",
+      "title": "이건 고양이...아냐???【버튜버 종족 맞추기】",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-05-08T09:00:01Z"
+    },
+    {
+      "id": "2PKNHe-oxr8",
+      "title": "[버튜버] 우주최강 아이돌 세랑이 2.0 데뷔! ✨ 폼 미친 새 아바타 대공개!",
+      "channel": "세랑",
+      "short": false,
+      "publishedAt": "2026-05-05T12:00:59Z"
+    },
+    {
+      "id": "8WEg5TjTAHo",
+      "title": "森の小さなレストラン(숲속의 작은 레스토랑) - 手嶌葵(테시마 아오이) (Cover by 므므네) #버튜버 #버츄얼아이돌 #vtuber #이귤락 #shorts",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-05-05T10:00:10Z"
+    },
+    {
+      "id": "RG0L_UhbpSA",
+      "title": "바나나차차 (BANANA CHACHA) · 뽀로로 (Pororo) 이귤락 ver",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-05-04T10:00:42Z"
+    },
+    {
+      "id": "U8NJzqP1nJ0",
+      "title": "무단횡단 하셨습니다",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-04-27T09:00:48Z"
+    },
+    {
+      "id": "ca-PfcO6BNM",
+      "title": "🚨입덕 주의🚨 꿀보이스 아이돌 세랑(Serang) 첫 공개!🎤 [데뷔 PV]",
+      "channel": "세랑",
+      "short": false,
+      "publishedAt": "2026-04-25T07:38:40Z"
+    },
+    {
+      "id": "1KL9yyomj2U",
+      "title": "아니 왜 내가 아닌거지?",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-04-18T10:00:02Z"
+    },
+    {
+      "id": "lkA6MJXSf5s",
+      "title": "아니 제가 그렇게 이쁜가요??",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-04-17T10:01:22Z"
+    },
+    {
+      "id": "_Cbfh4wrhWk",
+      "title": "조아라 님 xx 오래 하시죠?",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-04-10T03:00:43Z"
+    },
+    {
+      "id": "YJm6cumkyLE",
+      "title": "호랑수월가(나의 호랑이님 OST) 【Melin Cover】",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-04-09T09:00:45Z"
+    },
+    {
+      "id": "H0OZ9oaw1vM",
+      "title": "멜린은 어떤 사람이지?【유입 설명회】",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-04-05T11:00:22Z"
+    },
+    {
+      "id": "eeWjKmM2FrY",
+      "title": "나 빠른인데?",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-04-02T03:00:25Z"
+    },
+    {
+      "id": "8TwPUC20vko",
+      "title": "어른공격 고트",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-03-25T09:00:21Z"
+    },
+    {
+      "id": "eODzjegUAtU",
+      "title": "【멜린 데뷔 PV 】Melin Vtuber PV",
+      "channel": "멜린",
+      "short": false,
+      "publishedAt": "2026-03-21T11:49:17Z"
+    },
+    {
+      "id": "WLgrqsIkDRE",
+      "title": "새벽에 듣기 좋은 청소 ASMR",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-03-18T14:00:49Z"
+    },
+    {
+      "id": "dchxc40cJPI",
+      "title": "김윤아 - Going Home [Cover by 조아라]",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-02-24T11:00:06Z"
+    },
+    {
+      "id": "ei7PTX9_xaM",
+      "title": "[Teaser] ??????? [cover. 조아라]",
+      "channel": "조아라",
+      "short": false,
+      "publishedAt": "2026-02-21T09:00:55Z"
+    },
+    {
+      "id": "cneED1SPPng",
+      "title": "롤  했다면 한번 쯤 은 봤을 만한 사진",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-01-31T09:30:18Z"
+    },
+    {
+      "id": "ImyQulGhGk0",
+      "title": "노오란 - 몸매 (박재범 트롯ver.)",
+      "channel": "노아란",
+      "short": false,
+      "publishedAt": "2026-01-29T16:27:41Z"
+    },
+    {
+      "id": "sPRnt0rUpz8",
+      "title": "팬 서비스( ファンサ ) 한국어 【Cover by 이귤락】",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2026-01-27T12:00:06Z"
+    },
+    {
+      "id": "VFoMuIIBWE4",
+      "title": "그날 저는 새 언니가 생겼습니다",
+      "channel": "이귤락",
+      "short": false,
+      "publishedAt": "2025-12-28T05:15:03Z"
     }
   ]
 }
