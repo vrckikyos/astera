@@ -54,9 +54,7 @@ document.querySelectorAll("[data-site]").forEach((el) => {
 $("#year").textContent = new Date().getFullYear();
 $("#footerInfo").textContent = SITE.footerInfo;
 $("#auditionBtn").href = SITE.auditionForm;
-$("#mailGeneral").href = `mailto:${SITE.email}`;
 $("#mailGeneral").textContent = SITE.email;
-$("#mailBiz").href = `mailto:${SITE.businessEmail}`;
 $("#mailBiz").textContent = SITE.businessEmail;
 
 $("#footerSocial").innerHTML = Object.entries(SITE.socials)

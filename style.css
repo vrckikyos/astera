@@ -268,8 +268,8 @@ body.modal-open { overflow: hidden; }
 /* 문의 */
 .contact-grid { grid-template-columns: 1fr 1fr; }
 .contact-grid p { color: var(--muted); margin: 6px 0 16px; }
-.mail { color: var(--p3); font-weight: 700; word-break: break-all; }
-.mail:hover { text-decoration: underline; }
+/* 메일 주소: 링크 없이 글자로만 표시, 한 번 클릭하면 주소 전체가 선택되어 복사하기 쉬움 */
+.mail, .mail-text { color: var(--p3); font-weight: 700; word-break: break-all; user-select: all; -webkit-user-select: all; cursor: text; }
 
 /* 푸터 */
 .footer { border-top: 1px solid var(--line); padding: 40px 0; background: rgba(0, 0, 0, 0.25); }
