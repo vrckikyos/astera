@@ -70,7 +70,7 @@ const STREAMERS = [
   {
     name: "이귤락",
     nameEn: "Leegyoollock",
-    photo: "",
+    photo: "images/streamers/gyoollock.png",
     color: "#c19bf8",
     intro: "",
     tags: [],
