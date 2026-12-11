@@ -111,6 +111,7 @@ function creatorCard(c) {
     <div class="creator-photo">
       <img src="${esc(img)}" alt="${esc(c.name)} 프로필 이미지" loading="lazy" />
       ${c.generation ? `<span class="gen">${esc(c.generation)}</span>` : ""}
+      <span class="live-badge" data-live-name="${esc(c.name)}" hidden>LIVE</span>
     </div>
     <div class="creator-body">
       <h3>${esc(c.name)}${c.nameEn ? ` <small>${esc(c.nameEn)}</small>` : ""}</h3>
@@ -129,6 +130,39 @@ document.querySelectorAll(".creator img").forEach((img, i) => {
     img.src = placeholderAvatar(STREAMERS[i].name, STREAMERS[i].color);
   }, { once: true });
 });
+
+/* LIVE 표시: live.json (GitHub Actions 가 약 10분마다 갱신) 을 읽어
+   방송 중이면 빨간 LIVE(누르면 방송으로 이동), 아니면 회색 LIVE. 페이지를 켜 둔 동안 10분마다 다시 확인 */
+function updateLive() {
+  fetch(`live.json?t=${Date.now()}`, { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => {
+      document.querySelectorAll(".live-badge").forEach((el) => {
+        const s = d.creators?.[el.dataset.liveName];
+        if (!s) return;
+        const on = s.live === true;
+        el.classList.toggle("on", on);
+        el.hidden = false;
+        let link = el.closest("a.live-link");
+        if (on && s.url && !link) {
+          link = document.createElement("a");
+          link.className = "live-link";
+          link.target = "_blank";
+          link.rel = "noopener";
+          el.replaceWith(link);
+          link.appendChild(el);
+        }
+        if (link) {
+          if (on) { link.href = s.url; link.title = "지금 방송 중 - 눌러서 보러 가기"; }
+          else { link.replaceWith(el); }
+        }
+        el.title = on ? "지금 방송 중" : "방송 중이 아님";
+      });
+    })
+    .catch(() => {}); // 못 읽으면 LIVE 표시를 숨긴 채로 둠
+}
+updateLive();
+setInterval(updateLive, 10 * 60 * 1000);
 
 /* 플랫폼 필터 */
 const usedPlatforms = STREAM_PLATFORMS.filter((k) => STREAMERS.some((s) => s.platforms.some((p) => p.type === k)));
