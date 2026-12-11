@@ -66,7 +66,6 @@
 - **방송국 버튼**: `platforms`에 `{ type: "chzzk", url: "주소" }` 형태로 추가합니다. 사용 가능한 type: `chzzk`, `soop`, `youtube`, `twitch`, `x`, `instagram`, `tiktok`, `cafe`. 크리에이터 필터 탭에는 CHZZK·SOOP(·Twitch)만 나옵니다.
 - **협업사 로고**: 로고를 `images/partners/`에 넣고 `logo: "images/partners/파일이름.png"` 를 적습니다. 비워두면 이름 첫 글자가 나옵니다. 정사각형, 흰 배경 또는 투명 배경을 권장합니다.
 - **새 소식**: 4개까지 보이고 5번째는 흐리게 반쯤 보이며, 나머지는 목록 안에서 스크롤됩니다(자동).
-- **SITE의 `description`** 에는 "기술·디자인·운영·비즈니스"라는 표현이 남아 있습니다. 아바타 제작을 하지 않는다면 다듬을지 검토가 필요합니다.
 
 `index.html`에 직접 들어 있는 문구: 각 섹션 제목, "Astera가 제공하는 것" 아래 안내 문구, 협업사 안내 문구, 문의하기 카드 설명.
 

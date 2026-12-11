@@ -14,7 +14,7 @@ const SITE = {
   nameKo: "아스테라",
   tagline: "별처럼 빛나는 버추얼 크리에이터의 무대",
   description:
-    "Astera는 버추얼 스트리머가 오직 '방송'에만 집중할 수 있도록 기술·디자인·운영·비즈니스 전반을 함께하는 버추얼 MCN입니다.",
+    "모든 별은 저마다의 빛을 가지고 있습니다. Astera는 스트리머가 자신만의 빛을 찾고 더 밝게 빛날 수 있도록 함께 성장하는 버추얼 MCN입니다.",
   email: "sirayuki_@naver.com",     // 일반 문의
   businessEmail: "cv@crevizu.com",  // 광고/제휴 문의
   auditionForm: "https://forms.gle/P2KTXJ9x7coynuEo6", // 오디션 지원서 (구글폼)
