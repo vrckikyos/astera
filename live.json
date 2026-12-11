@@ -2,11 +2,11 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-11 02:35:45",
+      "startedAt": "2026-12-11 19:00:09",
+      "title": "종겜핀볼 첫경험데이 [아스테라]",
+      "soopLastStart": "2026-12-11 19:00:09",
       "soopTotal": 21088055
     },
     "노아란": {
@@ -38,10 +38,10 @@
       "title": ""
     },
     "세랑": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/71a3d031b8583db2e70398222c5a2393",
-      "startedAt": "2026-12-11 14:28:32",
-      "title": "[소통/유입환영] 동의게임 실패하고 후속 신작 갈아타기 【아스테라】"
+      "startedAt": "",
+      "title": ""
     },
     "멜린": {
       "live": false,
