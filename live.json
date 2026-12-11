@@ -3,35 +3,57 @@
   "creators": {
     "조아라": {
       "live": false,
-      "url": "https://play.sooplive.co.kr/joaras2"
+      "url": "https://play.sooplive.co.kr/joaras2",
+      "startedAt": "",
+      "title": "",
+      "soopLastStart": "2026-12-11 02:35:45",
+      "soopTotal": 21088055
     },
     "노아란": {
       "live": false,
-      "url": "https://play.sooplive.co.kr/aranroh"
+      "url": "https://play.sooplive.co.kr/aranroh",
+      "startedAt": "",
+      "title": "",
+      "soopLastStart": "2026-12-10 17:47:43",
+      "soopTotal": 15435533
     },
     "이귤락": {
       "live": false,
-      "url": "https://play.sooplive.co.kr/gyoollock2"
+      "url": "https://play.sooplive.co.kr/gyoollock2",
+      "startedAt": "",
+      "title": "",
+      "soopLastStart": "2026-12-10 18:28:57",
+      "soopTotal": 12841097
     },
     "푸르다": {
       "live": false,
-      "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8"
+      "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
+      "startedAt": "",
+      "title": ""
     },
     "코멧": {
       "live": false,
-      "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2"
+      "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2",
+      "startedAt": "",
+      "title": ""
     },
     "세랑": {
       "live": true,
-      "url": "https://chzzk.naver.com/live/71a3d031b8583db2e70398222c5a2393"
+      "url": "https://chzzk.naver.com/live/71a3d031b8583db2e70398222c5a2393",
+      "startedAt": "2026-12-11 14:28:32",
+      "title": "[소통/유입환영] 동의게임 실패하고 후속 신작 갈아타기 【아스테라】"
     },
     "멜린": {
       "live": false,
-      "url": "https://chzzk.naver.com/live/390687bafe777dcbfe204a4373e41125"
+      "url": "https://chzzk.naver.com/live/390687bafe777dcbfe204a4373e41125",
+      "startedAt": "",
+      "title": ""
     },
     "우주최강먼지": {
       "live": false,
-      "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a"
+      "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a",
+      "startedAt": "",
+      "title": ""
     }
   }
 }

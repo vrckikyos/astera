@@ -30,14 +30,14 @@ jobs:
       - name: 변경 사항 저장
         id: commit
         run: |
-          if [ -z "$(git status --porcelain -- live.json)" ]; then
+          if [ -z "$(git status --porcelain -- live.json live-history.json)" ]; then
             echo "변경 없음"
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add live.json
+          git add live.json live-history.json
           git commit -m "방송 상태 자동 갱신"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
           echo "changed=true" >> "$GITHUB_OUTPUT"
