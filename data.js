@@ -111,7 +111,7 @@ const STREAMERS = [
     nameEn: "Serang",
     photo: "images/streamers/serang.png",
     color: "#b7a6ff",
-    intro: "팬들의 마음을 살랑살랑 흔드는 버튜버 세랑 👾✨",
+    intro: "팬들의 마음을 살랑살랑 흔드는 세랑이",
     tags: ["게임", "노래뱅", "소통"],
     schedule: "",
     platforms: [
