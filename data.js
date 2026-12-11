@@ -103,7 +103,7 @@ const STREAMERS = [
     schedule: "",
     platforms: [
       { type: "chzzk", url: "https://chzzk.naver.com/b2d5af771e2ace887c86e514e953b4f2" },
-      { type: "youtube", url: "https://www.youtube.com/@Comet_030_RE" },
+      { type: "youtube", url: "https://www.youtube.com/@Comet_030" },
     ],
   },
   {
@@ -219,6 +219,51 @@ const PARTNERS = [
     url: "https://hgecreator.com/",
     logo: "images/partners/hge-games.png",
   },
+];
+
+// 노래 (커버곡) — 최신 곡을 맨 위에 추가하세요
+//  - id: 유튜브 영상 주소의 v= 뒤 11글자 (youtu.be/여기 부분)
+//  - title: 곡 제목, artist: 원곡 가수 (모르면 ""), singer: 부른 크리에이터 (여럿이면 쉼표로)
+//  - "전체 재생" 버튼은 이 목록 순서대로 유튜브에서 이어서 재생됩니다 (최대 50곡)
+const SONGS = [
+  { id: "BOmk8tx9eUA", title: "White", artist: "이세계아이돌", singer: "조아라, 노아란, 이귤락" },
+  { id: "MfgcHL1YqEI", title: "태양물고기", artist: "윤하", singer: "코멧" },
+  { id: "Xp3bSz0cX3w", title: "Glamorous Sky", artist: "Mika Nakashima", singer: "우주최강먼지" },
+  { id: "GreXBhFVsGE", title: "피날레 (フィナーレ)", artist: "eill", singer: "우주최강먼지" },
+  { id: "vhDxVafJmhE", title: "좋아해..", artist: "죠지", singer: "이귤락" },
+  { id: "us0n2CcSSho", title: "내가 죽으려고 생각한 것은", artist: "나카시마 미카", singer: "노아란" },
+  { id: "6mQa5dPFoHo", title: "PRETENDER", artist: "Official髭男dism", singer: "노아란" },
+  { id: "JY-lhG7cfxI", title: "사랑 감기에 실려 (恋風邪にのせて)", artist: "Vaundy", singer: "우주최강먼지" },
+  { id: "fLZRfI_xOEk", title: "Leo", artist: "유우리", singer: "노아란" },
+  { id: "0VxSJDKbXvU", title: "피차일반 (彼此一般)", artist: "음율", singer: "조아라" },
+  { id: "PZPS735r2Ic", title: "선잠", artist: "제이레빗", singer: "노아란" },
+  { id: "loz1Q5iTVCg", title: "ASH ISLAND OST", artist: "ASH ISLAND", singer: "이귤락 X 김긍락" },
+  { id: "QA6Xq2egW_M", title: "빌려줄게", artist: "신용재", singer: "노아란" },
+  { id: "LOu5WxbkmPc", title: "시시한 청춘에 남기는 노래", artist: "", singer: "멜린" },
+  { id: "8WEg5TjTAHo", title: "숲속의 작은 레스토랑 (森の小さなレストラン)", artist: "테시마 아오이", singer: "이귤락" },
+  { id: "RG0L_UhbpSA", title: "바나나차차", artist: "뽀로로", singer: "이귤락" },
+  { id: "YJm6cumkyLE", title: "호랑수월가", artist: "나의 호랑이님 OST", singer: "멜린" },
+  { id: "dchxc40cJPI", title: "Going Home", artist: "김윤아", singer: "조아라" },
+  { id: "47M2W4Xf24I", title: "프로포즈 (プロポーズ)", artist: "natori", singer: "우주최강먼지" },
+  { id: "sPRnt0rUpz8", title: "팬 서비스 (ファンサ) 한국어", artist: "HoneyWorks", singer: "이귤락" },
+  { id: "ImyQulGhGk0", title: "몸매 (트롯 ver.)", artist: "박재범", singer: "노아란" },
+  { id: "GdfEcFF03_k", title: "Snowman", artist: "Sia", singer: "노아란" },
+  { id: "G8PzIpGYnYw", title: "When This Rain Stops", artist: "WENDY", singer: "노아란" },
+  { id: "don_yftddDE", title: "Promise", artist: "에픽세븐 OST", singer: "노아란" },
+  { id: "QugAwxmposE", title: "I", artist: "태연", singer: "노아란" },
+  { id: "SiOibN3_xsg", title: "시작의 아이 (ハジマリのコ)", artist: "MAKTUB", singer: "노아란" },
+  { id: "8Mg8DWe5lAM", title: "Always Remember Us This Way", artist: "Lady Gaga", singer: "노아란" },
+  { id: "_AjCJ9Gd2QU", title: "Drowning", artist: "WOODZ", singer: "노아란" },
+  { id: "qsOra_paQgs", title: "Sweet Dreams, My Dear", artist: "로스트아크 OST", singer: "노아란" },
+  { id: "fpulNh99M9g", title: "역광 (逆光)", artist: "Ado", singer: "노아란" },
+  { id: "N3hIIVorGf4", title: "나는 최강 (私は最強)", artist: "Ado", singer: "노아란" },
+  { id: "VP691c_iP_I", title: "GOLDEN", artist: "HUNTR/X", singer: "노아란" },
+  { id: "Cp3gxGFNLPE", title: "오리 날다", artist: "체리필터", singer: "노아란" },
+  { id: "QAFr4pFMj3o", title: "고마워 (ありがとう)", artist: "SUPER BEAVER", singer: "우주최강먼지" },
+  { id: "lRn2lH0gSZg", title: "Butterfly", artist: "디지몬 어드벤처 OP", singer: "우주최강먼지" },
+  { id: "9IN3iOBfqmI", title: "아무것도 아니야 (なんでもないや)", artist: "RADWIMPS", singer: "우주최강먼지" },
+  { id: "78hRJWDgS4U", title: "mela!", artist: "녹황색사회", singer: "우주최강먼지" },
+  { id: "DcKLs5aGJls", title: "괴수의 꽃 노래 (怪獣の花唄)", artist: "Vaundy", singer: "우주최강먼지" },
 ];
 
 // 공지 / 뉴스 — 최신 소식을 맨 위에 추가하세요
