@@ -131,14 +131,47 @@ document.querySelectorAll(".creator img").forEach((img, i) => {
   }, { once: true });
 });
 
-/* LIVE 표시: live.json (GitHub Actions 가 약 10분마다 갱신) 을 읽어
-   방송 중이면 빨간 LIVE(누르면 방송으로 이동), 아니면 회색 LIVE. 페이지를 켜 둔 동안 10분마다 다시 확인 */
+/* LIVE 표시 — 방송 중이면 빨간 LIVE(누르면 방송으로 이동), 아니면 회색 LIVE
+   1) live.json: GitHub Actions 가 약 10분마다 갱신 (기본값, 그리고 누가 어느 채널인지 정보)
+   2) SOOP: 방문자 브라우저가 SOOP 에 직접 확인 (실시간)
+   3) 치지직: SITE.liveApi(Cloudflare 워커)가 있으면 그걸로 확인 (실시간)
+   페이지를 켜 둔 동안 2분마다 다시 확인 */
+const getJson = (url) => fetch(url, { cache: "no-store" }).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+
+async function fetchLiveStatus() {
+  const base = (await getJson(`live.json?t=${Date.now()}`)).creators || {};
+  const st = {};
+  const soop = {}, chzzk = {};
+  for (const [name, s] of Object.entries(base)) {
+    st[name] = { live: s.live === true, url: s.url };
+    const m = /play\.sooplive\.co\.kr\/([^/?#]+)/.exec(s.url || "");
+    const z = /chzzk\.naver\.com\/live\/([0-9a-f]{32})/.exec(s.url || "");
+    if (m) soop[name] = m[1];
+    if (z) chzzk[name] = z[1];
+  }
+  const jobs = Object.entries(soop).map(([name, id]) =>
+    getJson(`https://chapi.sooplive.co.kr/api/${encodeURIComponent(id)}/station`)
+      .then((d) => { if (d && d.station) st[name].live = d.broad != null; })
+      .catch(() => {}));
+  const ids = Object.values(chzzk);
+  if (SITE.liveApi && ids.length) {
+    jobs.push(getJson(`${SITE.liveApi}?ids=${ids.join(",")}`)
+      .then((d) => {
+        for (const [name, id] of Object.entries(chzzk)) {
+          if (d[id] && typeof d[id].live === "boolean") st[name].live = d[id].live;
+        }
+      })
+      .catch(() => {}));
+  }
+  await Promise.all(jobs);
+  return st;
+}
+
 function updateLive() {
-  fetch(`live.json?t=${Date.now()}`, { cache: "no-store" })
-    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((d) => {
+  fetchLiveStatus()
+    .then((st) => {
       document.querySelectorAll(".live-badge").forEach((el) => {
-        const s = d.creators?.[el.dataset.liveName];
+        const s = st[el.dataset.liveName];
         if (!s) return;
         const on = s.live === true;
         el.classList.toggle("on", on);
@@ -162,7 +195,7 @@ function updateLive() {
     .catch(() => {}); // 못 읽으면 LIVE 표시를 숨긴 채로 둠
 }
 updateLive();
-setInterval(updateLive, 10 * 60 * 1000);
+setInterval(updateLive, 2 * 60 * 1000);
 
 /* 플랫폼 필터 */
 const usedPlatforms = STREAM_PLATFORMS.filter((k) => STREAMERS.some((s) => s.platforms.some((p) => p.type === k)));

@@ -17,6 +17,9 @@ const SITE = {
     "모든 별은 저마다의 빛을 가지고 있습니다. Astera는 스트리머가 자신만의 빛을 찾고 더 밝게 빛날 수 있도록 함께 성장하는 버추얼 MCN입니다.",
   email: "sirayuki_@naver.com",     // 일반 문의
   businessEmail: "cv@crevizu.com",  // 광고/제휴 문의
+  // 치지직 방송 상태를 실시간으로 확인해 주는 Cloudflare 워커 주소 (cloudflare/live-worker.js).
+  // 비워 두면 치지직은 GitHub가 약 10분마다 확인한 결과(live.json)를 사용합니다.
+  liveApi: "",
   auditionForm: "https://forms.gle/P2KTXJ9x7coynuEo6", // 오디션 지원서 (구글폼)
   socials: {
     x: "https://x.com/astera_0824?s=11",
