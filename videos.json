@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2026-12-12T01:27:23+09:00",
+  "updatedAt": "2026-12-13T00:55:21+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "chrFJEzHaEs",
+      "title": "노아란-히로인(ヒロイン)(back number)",
+      "channel": "노아란",
+      "short": false,
+      "publishedAt": "2026-12-12T11:00:07Z"
+    },
+    {
+      "id": "juB7HENM4R4",
+      "title": "Multi Many people = MMO",
+      "channel": "이귤락",
+      "short": true,
+      "publishedAt": "2026-12-12T09:00:19Z"
+    },
+    {
+      "id": "GdYYGOvNhgY",
+      "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅!【2026.12.12】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-12T04:06:02Z"
+    },
     {
       "id": "5BOJ69-kFSE",
       "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅!【2026.12.10】",
@@ -1900,13 +1921,6 @@
       "publishedAt": "2026-06-17T02:00:00Z"
     },
     {
-      "id": "I3IgbQtTeek",
-      "title": "우리가 카페 가서 하는 생각 다 똑같음 #카페문화 #공감 #선택",
-      "channel": "이귤락",
-      "short": true,
-      "publishedAt": "2026-06-13T10:00:29Z"
-    },
-    {
       "id": "mz1H8X0LwB0",
       "title": "자동차는 굴러가면 되는거 아닌가요?",
       "channel": "이귤락",
@@ -2087,20 +2101,6 @@
       "channel": "노아란",
       "short": false,
       "publishedAt": "2026-01-29T16:27:41Z"
-    },
-    {
-      "id": "sPRnt0rUpz8",
-      "title": "팬 서비스( ファンサ ) 한국어 【Cover by 이귤락】",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-01-27T12:00:06Z"
-    },
-    {
-      "id": "VFoMuIIBWE4",
-      "title": "그날 저는 새 언니가 생겼습니다",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2025-12-28T05:15:03Z"
     }
   ]
 }
