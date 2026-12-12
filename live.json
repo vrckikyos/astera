@@ -13,7 +13,7 @@
       "live": true,
       "url": "https://play.sooplive.co.kr/aranroh",
       "startedAt": "2026-12-12 19:07:11",
-      "title": "오늘 생일인 사람 [아스테라]",
+      "title": "오늘 생일인 사람 팬갑 노래1곡 [아스테라]",
       "soopLastStart": "2026-12-12 19:07:11",
       "soopTotal": 15453102
     },
@@ -32,10 +32,10 @@
       "title": ""
     },
     "코멧": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2",
-      "startedAt": "2026-12-12 18:58:41",
-      "title": "금붕어 인형과 멜론 인형이 되(It Takes Two w.멜린) 【아스테라】"
+      "startedAt": "",
+      "title": ""
     },
     "세랑": {
       "live": false,
