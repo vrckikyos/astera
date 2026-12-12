@@ -10,12 +10,12 @@
       "soopTotal": 21153365
     },
     "노아란": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/aranroh",
-      "startedAt": "2026-12-12 19:07:11",
-      "title": "오늘 생일인 사람 팬갑 노래1곡 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-12 19:07:11",
-      "soopTotal": 15453102
+      "soopTotal": 15469383
     },
     "이귤락": {
       "live": false,
@@ -44,10 +44,10 @@
       "title": ""
     },
     "멜린": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/390687bafe777dcbfe204a4373e41125",
-      "startedAt": "2026-12-12 19:29:34",
-      "title": "금붕어 인형과 멜론인형 부부(w.코멧) 🍈[아스테라]"
+      "startedAt": "",
+      "title": ""
     },
     "우주최강먼지": {
       "live": false,
