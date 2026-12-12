@@ -2,11 +2,11 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-11 19:00:09",
+      "startedAt": "2026-12-12 18:00:41",
+      "title": "굿모닝 ^ㅁ^ [아스테라]",
+      "soopLastStart": "2026-12-12 18:00:41",
       "soopTotal": 21123997
     },
     "노아란": {
@@ -32,10 +32,10 @@
       "title": ""
     },
     "코멧": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-12 18:58:41",
+      "title": "합방까지 전을 구워 || 20:00 금붕어 인형과 멜론 인형이 되(It Takes Two w.멜린) 【아스테라】"
     },
     "세랑": {
       "live": false,
