@@ -230,6 +230,7 @@ const PARTNERS = [
 //  - title: 곡 제목, artist: 원곡 가수 (모르면 ""), singer: 부른 크리에이터 (여럿이면 쉼표로)
 //  - "전체 재생" 버튼은 이 목록 순서대로 유튜브에서 이어서 재생됩니다 (최대 50곡)
 const SONGS = [
+  { id: "chrFJEzHaEs", title: "히로인 (ヒロイン)", artist: "back number", singer: "노아란" },
   { id: "BOmk8tx9eUA", title: "White", artist: "이세계아이돌", singer: "조아라, 노아란, 이귤락" },
   { id: "MfgcHL1YqEI", title: "태양물고기", artist: "윤하", singer: "코멧" },
   { id: "Xp3bSz0cX3w", title: "Glamorous Sky", artist: "Mika Nakashima", singer: "우주최강먼지" },
