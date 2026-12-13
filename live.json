@@ -2,11 +2,11 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-12 19:59:41",
+      "startedAt": "2026-12-13 18:30:23",
+      "title": "하이퍼드 포켓몬 잡아드립니다 도전이에 의뢰해주세요 [아스테라]",
+      "soopLastStart": "2026-12-13 18:30:23",
       "soopTotal": 21153365
     },
     "노아란": {
