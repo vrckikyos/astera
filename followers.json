@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-15T01:25:09+09:00",
-  "total": 23664,
+  "updatedAt": "2026-12-16T01:22:34+09:00",
+  "total": 23671,
   "byPlatform": {
-    "soop": 7093,
-    "chzzk": 3915,
-    "youtube": 12656
+    "soop": 7091,
+    "chzzk": 3922,
+    "youtube": 12658
   },
   "creators": [
     {
       "name": "조아라",
-      "soop": 3170,
+      "soop": 3169,
       "youtube": 3020
     },
     {
       "name": "노아란",
-      "soop": 2157,
+      "soop": 2155,
       "youtube": 624
     },
     {
       "name": "이귤락",
-      "soop": 1766,
+      "soop": 1767,
       "youtube": 4960
     },
     {
       "name": "푸르다",
-      "chzzk": 619,
-      "youtube": 229
+      "chzzk": 621,
+      "youtube": 230
     },
     {
       "name": "코멧",
-      "chzzk": 1065,
-      "youtube": 20
+      "chzzk": 1067,
+      "youtube": 21
     },
     {
       "name": "세랑",
-      "chzzk": 789,
+      "chzzk": 792,
       "youtube": 2230
     },
     {
