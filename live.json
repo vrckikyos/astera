@@ -2,20 +2,20 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-16 19:00:10",
-      "title": "하이퍼드 ㅇㅅㅇ [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-16 19:00:10",
-      "soopTotal": 21200344
+      "soopTotal": 21213040
     },
     "노아란": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/aranroh",
-      "startedAt": "2026-12-16 19:35:46",
-      "title": "월-E가 되어볼게요. 본격 청소ASMR 방송 [SCRAPSCRAP] [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-16 19:35:46",
-      "soopTotal": 15523046
+      "soopTotal": 15533489
     },
     "이귤락": {
       "live": false,
