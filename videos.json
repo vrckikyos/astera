@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-16T01:30:40+09:00",
+  "updatedAt": "2026-12-17T00:37:39+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "OiqGfx5aDko",
+      "title": "아니 누가 햄버거를 이렇게 불러요ㅡㅡ",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-16T02:30:08Z"
+    },
     {
       "id": "F6Iq29ckBiE",
       "title": "지능테스트라며....",
@@ -1905,13 +1912,6 @@
       "channel": "우주최강먼지",
       "short": true,
       "publishedAt": "2026-06-22T10:02:34Z"
-    },
-    {
-      "id": "_DGOnp__VsI",
-      "title": "✨푸냉 야호~! ✨ 갸루 챌린지 오이쉬에 오이쉬에~ 🪼 #shorts #memes #vtuber",
-      "channel": "푸르다",
-      "short": true,
-      "publishedAt": "2026-06-22T07:11:18Z"
     },
     {
       "id": "loz1Q5iTVCg",
