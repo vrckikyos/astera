@@ -2,12 +2,12 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-18 02:18:19",
-      "title": "2부 프클 2일차 메시를 꿈꿉니다 w. 삐요코 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-18 02:18:19",
-      "soopTotal": 21239017
+      "soopTotal": 21246155
     },
     "노아란": {
       "live": false,
