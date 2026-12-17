@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T00:37:39+09:00",
+  "updatedAt": "2026-12-18T00:36:00+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "a1VAWG7qSCE",
+      "title": "아빠 바람폈어? #멜린 #vtuber #버츄얼 #잇테익스투",
+      "channel": "멜린",
+      "short": true,
+      "publishedAt": "2026-12-17T09:00:08Z"
+    },
+    {
+      "id": "gAZm4H4G4xM",
+      "title": "드랍더비트",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-17T02:30:06Z"
+    },
     {
       "id": "OiqGfx5aDko",
       "title": "아니 누가 햄버거를 이렇게 불러요ㅡㅡ",
@@ -1898,20 +1912,6 @@
       "channel": "이귤락",
       "short": true,
       "publishedAt": "2026-06-26T10:00:38Z"
-    },
-    {
-      "id": "hBI-uUWIAbE",
-      "title": "저혈압에서 고혈압까지 제로백 1초 #우주최강먼지 #vtuber #버튜버 #치지직스트리머 #협동게임 #게임  #wasd토리의모험 #토리의모험",
-      "channel": "우주최강먼지",
-      "short": true,
-      "publishedAt": "2026-06-26T03:10:10Z"
-    },
-    {
-      "id": "VWk8eQ204I0",
-      "title": "KageBow - 開拓者(개척자) Live Cover #우주최강먼지 #버튜버 #치지직스트리머 #노래 #cover #KageBow #開拓者 #ai노래 #이랏샤이",
-      "channel": "우주최강먼지",
-      "short": true,
-      "publishedAt": "2026-06-22T10:02:34Z"
     },
     {
       "id": "loz1Q5iTVCg",
