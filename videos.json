@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-18T00:36:00+09:00",
+  "updatedAt": "2026-12-19T00:35:41+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "5-GJ9vGDcyI",
+      "title": "🌸⭐ 【Live】나 3D 나왔대!!!【2026.12.18】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-18T09:17:59Z"
+    },
+    {
+      "id": "k7_KBhHu0MM",
+      "title": "제작자 나와.",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-18T02:30:30Z"
+    },
     {
       "id": "a1VAWG7qSCE",
       "title": "아빠 바람폈어? #멜린 #vtuber #버츄얼 #잇테익스투",
@@ -1907,13 +1921,6 @@
       "publishedAt": "2026-06-26T22:00:07Z"
     },
     {
-      "id": "tjM95XoSjEc",
-      "title": "영포티 구별하는 법",
-      "channel": "이귤락",
-      "short": true,
-      "publishedAt": "2026-06-26T10:00:38Z"
-    },
-    {
       "id": "loz1Q5iTVCg",
       "title": "ASH ISLAND - OST 【 이귤락 X 김긍락 】 COVER",
       "channel": "이귤락",
@@ -2094,13 +2101,6 @@
       "channel": "조아라",
       "short": false,
       "publishedAt": "2026-02-21T09:00:55Z"
-    },
-    {
-      "id": "cneED1SPPng",
-      "title": "롤  했다면 한번 쯤 은 봤을 만한 사진",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-01-31T09:30:18Z"
     }
   ]
 }
