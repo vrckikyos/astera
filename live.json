@@ -10,11 +10,11 @@
       "soopTotal": 21246155
     },
     "노아란": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/aranroh",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-17 21:01:23",
+      "startedAt": "2026-12-18 20:27:45",
+      "title": "불금엔 피짜 [아스테라]",
+      "soopLastStart": "2026-12-18 20:27:45",
       "soopTotal": 15553911
     },
     "이귤락": {
@@ -26,10 +26,10 @@
       "soopTotal": 12890168
     },
     "푸르다": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-18 20:58:27",
+      "title": " 운동가기 싫어서 오늘도 도망친 해파리 등장 [아스테라]"
     },
     "코멧": {
       "live": false,
@@ -53,7 +53,7 @@
       "live": true,
       "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a",
       "startedAt": "2026-12-18 19:59:59",
-      "title": "🌸⭐ 야 나 3D 나왔대ㅋㅋ 【아스테라】"
+      "title": "🌸⭐ ㅋㅋ잉;;더빙해볼게  【아스테라】"
     }
   }
 }
