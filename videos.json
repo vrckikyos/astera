@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-19T00:35:41+09:00",
+  "updatedAt": "2026-12-20T00:26:55+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "FvErz3GBnX8",
+      "title": "나름 논리적이였는디;;;;;",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-19T02:30:38Z"
+    },
     {
       "id": "5-GJ9vGDcyI",
       "title": "🌸⭐ 【Live】나 3D 나왔대!!!【2026.12.18】",
       "channel": "우주최강먼지",
       "short": false,
-      "publishedAt": "2026-12-18T09:17:59Z"
+      "publishedAt": "2026-12-18T19:26:04Z"
     },
     {
       "id": "k7_KBhHu0MM",
@@ -1912,13 +1919,6 @@
       "channel": "푸르다",
       "short": true,
       "publishedAt": "2026-06-27T08:41:02Z"
-    },
-    {
-      "id": "Hqr7Lh6a-VY",
-      "title": "알아듣기 힘든 경상도 사투리 1위",
-      "channel": "이귤락",
-      "short": true,
-      "publishedAt": "2026-06-26T22:00:07Z"
     },
     {
       "id": "loz1Q5iTVCg",
