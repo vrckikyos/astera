@@ -2,12 +2,12 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-19 19:00:44",
-      "title": "하이퍼드 즐기기 두가자 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-19 19:00:44",
-      "soopTotal": 21292808
+      "soopTotal": 21303255
     },
     "노아란": {
       "live": false,
