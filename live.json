@@ -13,7 +13,7 @@
       "live": true,
       "url": "https://play.sooplive.co.kr/aranroh",
       "startedAt": "2026-12-21 19:20:18",
-      "title": "캬학  [아스테라]",
+      "title": "일단 술을 마셔 ; [아스테라]",
       "soopLastStart": "2026-12-21 19:20:18",
       "soopTotal": 15571589
     },
@@ -32,10 +32,10 @@
       "title": ""
     },
     "코멧": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-21 19:59:06",
+      "title": "일주일의 시작부터 회사 1시간 지각했어요! 【아스테라】"
     },
     "세랑": {
       "live": false,
@@ -50,10 +50,10 @@
       "title": ""
     },
     "우주최강먼지": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a",
-      "startedAt": "2026-12-21 18:01:28",
-      "title": "🌸⭐ 빙하기 끄으으읏!!!!!! 【아스테라】"
+      "startedAt": "",
+      "title": ""
     }
   }
 }
