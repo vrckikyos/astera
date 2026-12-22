@@ -2,12 +2,12 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-22 19:00:33",
-      "title": "싱크룸 납치 소녀팟 w. 스노, 히무루, 연솔, 치치, 다룽 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-22 19:00:33",
-      "soopTotal": 21357677
+      "soopTotal": 21366039
     },
     "노아란": {
       "live": false,
