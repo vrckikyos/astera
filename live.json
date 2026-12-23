@@ -2,12 +2,12 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-23 19:01:20",
-      "title": "ㅇㅅㅇ [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-23 19:01:20",
-      "soopTotal": 21383959
+      "soopTotal": 21398060
     },
     "노아란": {
       "live": false,
@@ -26,10 +26,10 @@
       "soopTotal": 12890168
     },
     "푸르다": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
-      "startedAt": "2026-12-23 20:58:11",
-      "title": "[소통] 크리스마스에 같이 마실 와인을 만들어봐요~! [아스테라]"
+      "startedAt": "",
+      "title": ""
     },
     "코멧": {
       "live": false,
