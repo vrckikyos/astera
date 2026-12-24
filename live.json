@@ -26,10 +26,10 @@
       "soopTotal": 12890168
     },
     "푸르다": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
-      "startedAt": "2026-12-24 19:38:39",
-      "title": "선물 배달 다한 김에 집지으러 갑니다요~ (w.코멧,멜린) [아스테라]"
+      "startedAt": "",
+      "title": ""
     },
     "코멧": {
       "live": true,
@@ -44,10 +44,10 @@
       "title": ""
     },
     "멜린": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/390687bafe777dcbfe204a4373e41125",
-      "startedAt": "2026-12-24 20:06:18",
-      "title": "선물 다 주고 집 만들러(w.푸르다, 코멧)🍈[아스테라]"
+      "startedAt": "",
+      "title": ""
     },
     "우주최강먼지": {
       "live": false,
