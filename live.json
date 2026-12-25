@@ -26,16 +26,16 @@
       "soopTotal": 12890168
     },
     "푸르다": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-25 20:59:23",
+      "title": "[룰렛데이] 푸냉아~!! 메리 푸리스마스~!! [아스테라]"
     },
     "코멧": {
       "live": true,
       "url": "https://chzzk.naver.com/live/b2d5af771e2ace887c86e514e953b4f2",
       "startedAt": "2026-12-25 19:59:31",
-      "title": "방금 일어나써요 【아스테라】"
+      "title": "크리스마스 맞이 눈치우기 【아스테라】"
     },
     "세랑": {
       "live": false,
@@ -44,10 +44,10 @@
       "title": ""
     },
     "멜린": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/390687bafe777dcbfe204a4373e41125",
-      "startedAt": "2026-12-25 18:00:38",
-      "title": "[룰렛]메리 크리스마스~🍈[아스테라]"
+      "startedAt": "",
+      "title": ""
     },
     "우주최강먼지": {
       "live": false,
