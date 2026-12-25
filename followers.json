@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T00:33:27+09:00",
+  "updatedAt": "2026-12-25T13:46:59+09:00",
   "total": 23748,
   "byPlatform": {
-    "soop": 7077,
-    "chzzk": 3989,
-    "youtube": 12682
+    "soop": 7075,
+    "chzzk": 3990,
+    "youtube": 12683
   },
   "creators": [
     {
@@ -14,17 +14,17 @@
     },
     {
       "name": "노아란",
-      "soop": 2149,
-      "youtube": 624
+      "soop": 2148,
+      "youtube": 625
     },
     {
       "name": "이귤락",
-      "soop": 1760,
+      "soop": 1759,
       "youtube": 4950
     },
     {
       "name": "푸르다",
-      "chzzk": 646,
+      "chzzk": 647,
       "youtube": 232
     },
     {

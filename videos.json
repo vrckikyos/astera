@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-25T00:41:08+09:00",
+  "updatedAt": "2026-12-25T13:54:45+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "OzCYO79YRWQ",
+      "title": "첫 눈 - EXO [Cover By 푸르다, 설도담]",
+      "channel": "푸르다",
+      "short": false,
+      "publishedAt": "2026-12-25T03:25:06Z"
+    },
+    {
+      "id": "iLQr81LtvZM",
+      "title": "hump back - 친애하는 소년이여(拝啓、少年よ) / Live Cover",
+      "channel": "우주최강먼지",
+      "short": true,
+      "publishedAt": "2026-12-25T02:00:26Z"
+    },
+    {
+      "id": "Fzsdd6uU9NQ",
+      "title": "🌸⭐ 【Live】미리크리스마스얌【2026.12.22】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-24T18:32:47Z"
+    },
+    {
+      "id": "e9170B6aFsg",
+      "title": "🌸⭐ 【Live】미리크리스마스얌【2026.12.22】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-24T17:16:41Z"
+    },
     {
       "id": "trgKtye8Fmc",
       "title": "더빙 게임 막차탑승!",
@@ -15,20 +43,6 @@
       "channel": "조아라",
       "short": true,
       "publishedAt": "2026-12-24T03:00:06Z"
-    },
-    {
-      "id": "Fzsdd6uU9NQ",
-      "title": "🌸⭐ 【Live】미리크리스마스얌【2026.12.22】",
-      "channel": "우주최강먼지",
-      "short": false,
-      "publishedAt": "2026-12-24T02:29:43Z"
-    },
-    {
-      "id": "e9170B6aFsg",
-      "title": "🌸⭐ 【Live】미리크리스마스얌【2026.12.22】",
-      "channel": "우주최강먼지",
-      "short": false,
-      "publishedAt": "2026-12-24T01:16:08Z"
     },
     {
       "id": "ooAsZKkxSKA",
@@ -1970,13 +1984,6 @@
       "publishedAt": "2026-07-01T08:11:14Z"
     },
     {
-      "id": "Vr25obScAw8",
-      "title": "⚡mosi mosi? 모시모시 챌린지 도전🎶 #버튜버 #챌린지 #vtuber",
-      "channel": "세랑",
-      "short": true,
-      "publishedAt": "2026-06-27T08:55:59Z"
-    },
-    {
       "id": "loz1Q5iTVCg",
       "title": "ASH ISLAND - OST 【 이귤락 X 김긍락 】 COVER",
       "channel": "이귤락",
@@ -2094,13 +2101,6 @@
       "channel": "이귤락",
       "short": false,
       "publishedAt": "2026-04-17T10:01:22Z"
-    },
-    {
-      "id": "_Cbfh4wrhWk",
-      "title": "조아라 님 xx 오래 하시죠?",
-      "channel": "조아라",
-      "short": false,
-      "publishedAt": "2026-04-10T03:00:43Z"
     }
   ]
 }
