@@ -11,3 +11,4 @@
 - 사용자가 준 링크·이름은 열어서 확인하고, 오타나 불일치가 의심되면 적용 전후로 알려준다.
 - 큰 디자인 변경은 공개 사이트에 올리기 전에 로컬 미리보기로 먼저 보여주고 승인받는다.
 - YouTube API 키는 GitHub Secret `YOUTUBE_API_KEY`에만 있다. 키 값을 코드·채팅에 넣지 않는다.
+- 노래: 직접 넣는 곡은 `data.js`의 `SONGS`, 자동으로 찾은 곡은 봇이 만드는 `songs.json`(매일 00시 영상 갱신 직후 `scripts/update-songs.py`가 Claude로 판단, Secret `ANTHROPIC_API_KEY` 필요). `songs.json`은 직접 편집하지 않되, 잘못 들어간 곡은 `songs`에서 빼고 id를 `checked`에 남긴다.

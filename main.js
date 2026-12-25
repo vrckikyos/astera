@@ -275,19 +275,22 @@ $("#auditionSteps").innerHTML = AUDITION.steps
   .map((s, i) => `<li><span class="num">STEP ${i + 1}</span>${esc(s)}</li>`)
   .join("");
 
-/* ---------- 노래 (data.js 의 SONGS → 크리에이터별로 골라 보기, 전체 재생은 유튜브로 이어서 재생) ---------- */
+/* ---------- 노래 (data.js 의 SONGS + 자동으로 찾은 songs.json → 크리에이터별로 골라 보기, 전체 재생은 유튜브로 이어서 재생) ---------- */
 (function music() {
-  if (typeof SONGS === "undefined" || !SONGS.length) return;
+  if (typeof SONGS === "undefined") return;
   const PAGE = 8; // 처음에 보여줄 곡 수 (더 보기로 펼침)
   const grid = $("#songGrid"), more = $("#songMore"), playAll = $("#songPlayAll"), bar = $("#songFilters");
-  let filter = "all", expanded = false;
+  let filter = "all", expanded = false, ALL = SONGS.slice();
 
+  const list = () => (filter === "all" ? ALL : ALL.filter((s) => s.singer.includes(filter)));
   // 노래가 있는 크리에이터만 필터 버튼으로 (크리에이터 목록 순서대로)
-  const singers = STREAMERS.map((c) => c.name).filter((n) => SONGS.some((s) => s.singer.includes(n)));
-  const list = () => (filter === "all" ? SONGS : SONGS.filter((s) => s.singer.includes(filter)));
-  bar.innerHTML =
-    `<button class="chip active" data-song-filter="all">전체 <small>${SONGS.length}</small></button>` +
-    singers.map((n) => `<button class="chip" data-song-filter="${esc(n)}">${esc(n)} <small>${SONGS.filter((s) => s.singer.includes(n)).length}</small></button>`).join("");
+  function buildFilters() {
+    const singers = STREAMERS.map((c) => c.name).filter((n) => ALL.some((s) => s.singer.includes(n)));
+    if (filter !== "all" && !singers.includes(filter)) filter = "all";
+    bar.innerHTML =
+      `<button class="chip${filter === "all" ? " active" : ""}" data-song-filter="all">전체 <small>${ALL.length}</small></button>` +
+      singers.map((n) => `<button class="chip${filter === n ? " active" : ""}" data-song-filter="${esc(n)}">${esc(n)} <small>${ALL.filter((s) => s.singer.includes(n)).length}</small></button>`).join("");
+  }
 
   const card = (s) => {
     const title = s.artist ? `${s.title} - ${s.artist}` : s.title;
@@ -326,8 +329,26 @@ $("#auditionSteps").innerHTML = AUDITION.steps
   });
   more.addEventListener("click", () => { expanded = true; render(); });
 
-  render();
-  $("#music").hidden = false;
+  function show() {
+    if (!ALL.length) return;
+    buildFilters();
+    render();
+    $("#music").hidden = false;
+  }
+  show();
+
+  // 자동으로 찾은 새 노래(songs.json)를 맨 앞에 붙임 (직접 넣은 SONGS 와 겹치면 SONGS 쪽을 씀)
+  fetch("songs.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((d) => {
+      const have = new Set(SONGS.map((s) => s.id));
+      const auto = (Array.isArray(d.songs) ? d.songs : [])
+        .filter((s) => s && /^[A-Za-z0-9_-]{11}$/.test(s.id) && s.title && s.singer && !have.has(s.id));
+      if (!auto.length) return;
+      ALL = auto.concat(SONGS);
+      show();
+    })
+    .catch(() => {});
 })();
 
 /* ---------- 영상 (videos.json → 오른쪽에서 왼쪽으로 흐르는 줄, 누르면 페이지 안에서 재생) ---------- */
