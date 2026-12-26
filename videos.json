@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-26T00:37:36+09:00",
+  "updatedAt": "2026-12-27T00:26:42+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "XnjcYwJrGcs",
+      "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅【2026.12.26】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-26T07:27:33Z"
+    },
+    {
+      "id": "UYp_nggXa34",
+      "title": "[명일방주 음악회 2022년 같이보기] 첫 음악회인데도 어마무시한걸?",
+      "channel": "푸르다",
+      "short": false,
+      "publishedAt": "2026-12-26T06:03:16Z"
+    },
     {
       "id": "OzCYO79YRWQ",
       "title": "첫 눈 - EXO | Cover By 푸르다, 설도담",
@@ -2087,20 +2101,6 @@
       "channel": "세랑",
       "short": false,
       "publishedAt": "2026-04-25T07:38:40Z"
-    },
-    {
-      "id": "1KL9yyomj2U",
-      "title": "아니 왜 내가 아닌거지?",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-04-18T10:00:02Z"
-    },
-    {
-      "id": "lkA6MJXSf5s",
-      "title": "아니 제가 그렇게 이쁜가요??",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-04-17T10:01:22Z"
     }
   ]
 }
