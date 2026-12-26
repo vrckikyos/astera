@@ -2,11 +2,11 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-25 19:30:52",
+      "startedAt": "2026-12-26 19:00:31",
+      "title": "캐ㅡ치캐치 [아스테라]",
+      "soopLastStart": "2026-12-26 19:00:31",
       "soopTotal": 21423843
     },
     "노아란": {
