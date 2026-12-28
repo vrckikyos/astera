@@ -10,11 +10,11 @@
       "soopTotal": 21491555
     },
     "노아란": {
-      "live": false,
+      "live": true,
       "url": "https://play.sooplive.co.kr/aranroh",
-      "startedAt": "",
-      "title": "",
-      "soopLastStart": "2026-12-26 22:57:26",
+      "startedAt": "2026-12-28 18:34:35",
+      "title": "라비안 오디션 대기중 [아스테라]",
+      "soopLastStart": "2026-12-28 18:34:35",
       "soopTotal": 15645581
     },
     "이귤락": {
@@ -50,10 +50,10 @@
       "title": ""
     },
     "우주최강먼지": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-28 18:30:54",
+      "title": "🌸⭐ 꼬질아아.. 술이 안깬다 이거 우쮸카냐.... 【아스테라】"
     }
   }
 }
