@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-28T00:27:55+09:00",
+  "updatedAt": "2026-12-29T00:43:04+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "ClhQA7L-GOc",
+      "title": "🌸⭐ 【Live】잉 숙취...【2026.12.28】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2026-12-28T09:15:12Z"
+    },
     {
       "id": "XnjcYwJrGcs",
       "title": "🌸⭐ 【Live】이쑈니 츠쿠루 플리뱅【2026.12.26】",
@@ -2094,13 +2101,6 @@
       "channel": "조아라",
       "short": false,
       "publishedAt": "2026-04-27T09:00:48Z"
-    },
-    {
-      "id": "ca-PfcO6BNM",
-      "title": "🚨입덕 주의🚨 꿀보이스 아이돌 세랑(Serang) 첫 공개!🎤 [데뷔 PV]",
-      "channel": "세랑",
-      "short": false,
-      "publishedAt": "2026-04-25T07:38:40Z"
     }
   ]
 }
