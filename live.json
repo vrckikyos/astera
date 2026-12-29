@@ -26,10 +26,10 @@
       "soopTotal": 12895721
     },
     "푸르다": {
-      "live": false,
+      "live": true,
       "url": "https://chzzk.naver.com/live/2aad85c87347d0fe28445865615e26f8",
-      "startedAt": "",
-      "title": ""
+      "startedAt": "2026-12-29 20:58:15",
+      "title": "오늘부로 커피랑 손절했습니다 [아스테라]"
     },
     "코멧": {
       "live": false,
@@ -50,10 +50,10 @@
       "title": ""
     },
     "우주최강먼지": {
-      "live": true,
+      "live": false,
       "url": "https://chzzk.naver.com/live/9b7304df7b3b6e16b2637a284f30671a",
-      "startedAt": "2026-12-29 19:28:53",
-      "title": "🌸⭐ [공겜] 고시원에선 무슨일이 【아스테라】"
+      "startedAt": "",
+      "title": ""
     }
   }
 }
