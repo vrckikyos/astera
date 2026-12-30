@@ -2,12 +2,12 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-30 19:00:49",
-      "title": "골키퍼 4일차 유망주 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-30 19:00:49",
-      "soopTotal": 21509506
+      "soopTotal": 21528389
     },
     "노아란": {
       "live": false,
