@@ -2,20 +2,20 @@
   "_설명": "자동 생성 파일 (scripts/update-live.ps1). 직접 고치지 마세요.",
   "creators": {
     "조아라": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/joaras2",
-      "startedAt": "2026-12-31 19:00:12",
-      "title": "아란이와 도란도란 주루마블 새복많~_~ [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-31 19:00:12",
-      "soopTotal": 21546377
+      "soopTotal": 21558713
     },
     "노아란": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/aranroh",
-      "startedAt": "2026-12-31 19:56:32",
-      "title": "조아라랑 주루마블 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-31 19:56:32",
-      "soopTotal": 15719594
+      "soopTotal": 15731480
     },
     "이귤락": {
       "live": false,
