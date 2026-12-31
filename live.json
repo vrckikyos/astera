@@ -5,9 +5,9 @@
       "live": true,
       "url": "https://play.sooplive.co.kr/joaras2",
       "startedAt": "2026-12-31 19:00:12",
-      "title": "아란이와 도란도란 주루마블 [아스테라]",
+      "title": "아란이와 도란도란 주루마블 새복많~_~ [아스테라]",
       "soopLastStart": "2026-12-31 19:00:12",
-      "soopTotal": 21528389
+      "soopTotal": 21546377
     },
     "노아란": {
       "live": true,
@@ -15,15 +15,15 @@
       "startedAt": "2026-12-31 19:56:32",
       "title": "조아라랑 주루마블 [아스테라]",
       "soopLastStart": "2026-12-31 19:56:32",
-      "soopTotal": 15704986
+      "soopTotal": 15719594
     },
     "이귤락": {
-      "live": true,
+      "live": false,
       "url": "https://play.sooplive.co.kr/gyoollock2",
-      "startedAt": "2026-12-31 22:39:10",
-      "title": "몰래온 손님 [아스테라]",
+      "startedAt": "",
+      "title": "",
       "soopLastStart": "2026-12-31 22:39:10",
-      "soopTotal": 12895721
+      "soopTotal": 12902359
     },
     "푸르다": {
       "live": false,
