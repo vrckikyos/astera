@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2027-01-01T00:43:05+09:00",
+  "updatedAt": "2027-01-02T00:44:53+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "ThynxnKcy-s",
+      "title": "혼자 방송 준비하고 있다면 | 아스테라 2기 연습생 모집 #버추얼 #버튜버 #shorts #2기생 #chzzk #mcn",
+      "channel": "Astera",
+      "short": true,
+      "publishedAt": "2027-01-01T09:50:46Z"
+    },
+    {
+      "id": "zYzKPYD0jZ8",
+      "title": "아스테라 2기 연습생을 모집합니다 | 버추얼 크리에이터 모집",
+      "channel": "Astera",
+      "short": false,
+      "publishedAt": "2027-01-01T09:36:21Z"
+    },
+    {
+      "id": "tOa-AXOaW6U",
+      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2027-01-01T03:21:33Z"
+    },
+    {
+      "id": "QamIiR_jEeU",
+      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2027-01-01T01:55:55Z"
+    },
     {
       "id": "QA2WQGF0dEk",
       "title": "🌸⭐ 【Live】올해 마지막 플리뱅【2026.12.31】",
@@ -2019,13 +2047,6 @@
       "publishedAt": "2026-07-01T11:15:35Z"
     },
     {
-      "id": "gfwv1-3pBzw",
-      "title": "다이죠Vv데쇼! ✌🏻 #おつかれSUMMER #vtuber #shorts #memes",
-      "channel": "푸르다",
-      "short": true,
-      "publishedAt": "2026-07-01T08:11:14Z"
-    },
-    {
       "id": "loz1Q5iTVCg",
       "title": "ASH ISLAND - OST 【 이귤락 X 김긍락 】 COVER",
       "channel": "이귤락",
@@ -2080,27 +2101,6 @@
       "channel": "세랑",
       "short": false,
       "publishedAt": "2026-05-22T01:09:29Z"
-    },
-    {
-      "id": "cvissU5NHWE",
-      "title": "인터넷에서 정모하면 만날 수 있는 사람들",
-      "channel": "이귤락",
-      "short": false,
-      "publishedAt": "2026-05-15T10:00:59Z"
-    },
-    {
-      "id": "0UfN5bShHQI",
-      "title": "이건 고양이...아냐???【버튜버 종족 맞추기】",
-      "channel": "멜린",
-      "short": false,
-      "publishedAt": "2026-05-08T09:00:01Z"
-    },
-    {
-      "id": "2PKNHe-oxr8",
-      "title": "[버튜버] 우주최강 아이돌 세랑이 2.0 데뷔! ✨ 폼 미친 새 아바타 대공개!",
-      "channel": "세랑",
-      "short": false,
-      "publishedAt": "2026-05-05T12:00:59Z"
     }
   ]
 }
