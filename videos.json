@@ -1,7 +1,28 @@
 {
-  "updatedAt": "2027-01-02T00:44:53+09:00",
+  "updatedAt": "2027-01-03T00:27:44+09:00",
   "source": "api",
   "videos": [
+    {
+      "id": "vrNucwww9cM",
+      "title": "🌸⭐ 【Live】멍지와쨩!【2026.12.31】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2027-01-02T10:33:46Z"
+    },
+    {
+      "id": "tOa-AXOaW6U",
+      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2027-01-01T18:25:20Z"
+    },
+    {
+      "id": "QamIiR_jEeU",
+      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
+      "channel": "우주최강먼지",
+      "short": false,
+      "publishedAt": "2027-01-01T16:08:21Z"
+    },
     {
       "id": "ThynxnKcy-s",
       "title": "혼자 방송 준비하고 있다면 | 아스테라 2기 연습생 모집 #버추얼 #버튜버 #shorts #2기생 #chzzk #mcn",
@@ -15,20 +36,6 @@
       "channel": "Astera",
       "short": false,
       "publishedAt": "2027-01-01T09:36:21Z"
-    },
-    {
-      "id": "tOa-AXOaW6U",
-      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
-      "channel": "우주최강먼지",
-      "short": false,
-      "publishedAt": "2027-01-01T03:21:33Z"
-    },
-    {
-      "id": "QamIiR_jEeU",
-      "title": "🌸⭐ 【Live】햅삐뉴이어어【2026.12.31】",
-      "channel": "우주최강먼지",
-      "short": false,
-      "publishedAt": "2027-01-01T01:55:55Z"
     },
     {
       "id": "QA2WQGF0dEk",
@@ -2094,13 +2101,6 @@
       "channel": "멜린",
       "short": false,
       "publishedAt": "2026-05-22T09:00:38Z"
-    },
-    {
-      "id": "KuN4tfW4Juc",
-      "title": "🚨고막주의🚨 전설의 파란 괴물 등장... 저한테 왜 이러세요😭 | 아오오니 1탄",
-      "channel": "세랑",
-      "short": false,
-      "publishedAt": "2026-05-22T01:09:29Z"
     }
   ]
 }
